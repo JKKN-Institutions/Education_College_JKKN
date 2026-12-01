@@ -8,6 +8,7 @@ import AdmissionHero from './AdmissionHero'
 import EligibilitySection from './EligibilitySection'
 import AdmissionProcess from './AdmissionProcess'
 import AdmissionRoutes from './AdmissionRoutes'
+import LastDate2026 from './LastDate2026'
 import StateCounsellingSteps from './StateCounsellingSteps'
 import AdmissionGuides from './AdmissionGuides'
 import CampusLifeGuides from './CampusLifeGuides'
@@ -34,6 +35,9 @@ import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 // DELIBERATELY NOT PROMISED IN THE TITLE: a last date. Four of the seven queries ask WHEN, and
 // the 2026 dates are still blank in Facts-Master (DEC-04). Ranking a page that cannot answer
 // its own query buys a bounce, not an admission. Add the date block when the office confirms.
+// 2026-12-01 (GL6-399): the 2026-27 cycle's last date is now on the page (LastDate2026), read from
+// TNTEU's own circulars - a university document, not a college date. JKKN's own 2027-28 dates still
+// wait for the office; the title stays "2026" until February 2027 (user decision 2026-11-02).
 export const metadata = seoMetadata(
     'B.Ed Admission & Counselling 2026 Tamil Nadu - JKKN College',
     'B.Ed admission & counselling 2026-27 in Tamil Nadu at JKKN College of Education, Namakkal. Eligibility, fees, 10 subjects. NCTE approved, TNTEU affiliated.',
@@ -189,6 +193,8 @@ export default function AdmissionPage() {
         {/* Sits right after the process, because the first thing a Tamil Nadu applicant needs
             to know is WHICH of the two routes they are on - added 2026-08-25 */}
         <AdmissionRoutes />
+        {/* GL6-399 (2026-12-01): the 2026-27 last date from TNTEU's circulars, right after the routes */}
+        <LastDate2026 />
         {/* Step 2 (2026-11-02): HOW the state route runs, right after WHICH route applies */}
         <StateCounsellingSteps />
         <DocumentsRequired />
