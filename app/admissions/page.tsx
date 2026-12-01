@@ -40,7 +40,11 @@ import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 // wait for the office; the title stays "2026" until February 2027 (user decision 2026-11-02).
 export const metadata = seoMetadata(
     'B.Ed Admission & Counselling 2026 Tamil Nadu - JKKN College',
-    'B.Ed admission & counselling 2026-27 in Tamil Nadu at JKKN College of Education, Namakkal. Eligibility, fees, 10 subjects. NCTE approved, TNTEU affiliated.',
+    // GL6-399 (2026-12-01, user D1 = A): the snippet answers the "last date" searches; "NCTE approved"
+    // stays in metadata by the user's 2026-11-21 rule. Was: "B.Ed admission & counselling 2026-27 in
+    // Tamil Nadu at JKKN College of Education, Namakkal. Eligibility, fees, 10 subjects. NCTE approved,
+    // TNTEU affiliated."
+    'B.Ed admission in Tamil Nadu at JKKN College of Education: 2026-27 closed (TNTEU last date 22.10.2026), 2027-28 enquiry open. Fees, eligibility, NCTE approved.',
   '/admissions',
   {
     absolute: true,
