@@ -30,7 +30,7 @@ export default function AdmissionFAQ() {
     },
     {
       question: 'When does B.Ed admission 2027 start in Tamil Nadu?',
-      answer: "No 2027-28 date is announced yet (as of 2 November 2026). For 2026-27, the state issued its B.Ed admission guidelines, G.O.(D) No.144, on 18 June 2026, and the last date came by press release. JKKN self-financing seats follow the college's own dates - call +91 9345855001.",
+      answer: "No 2027-28 date is announced yet (as of 1 December 2026). For 2026-27, the state issued its B.Ed admission guidelines, G.O.(D) No.144, on 18 June 2026, and the last date came by press release. JKKN self-financing seats follow the college's own dates - call +91 9345855001.",
       voice: 'B.Ed admission 2027 eppo start aagum?'
     },
     // GL6-399 (2026-12-01): TNTEU circulars, lib/tnteu-bed-admission-2026-27.ts. Same words in page.tsx FAQPage.

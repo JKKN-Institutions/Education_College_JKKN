@@ -99,7 +99,7 @@ export default function AdmissionTimeline() {
             B.Ed Admission 2027-28 Dates &mdash; Where They Will Be Published
           </h3>
           <p className="text-sm text-gray-600 mb-5">
-            No 2027-28 date is out yet (as of 2 November 2026). Government and government-aided
+            No 2027-28 date is out yet (as of 1 December 2026). Government and government-aided
             colleges of education admit through the Government of Tamil Nadu B.Ed admission
             portal - in 2026-27 that was www.tngasa.in, under G.O.(D) No.144. The degree is awarded by Tamil Nadu Teachers Education
             University (TNTEU), which publishes the academic calendar. JKKN self-financing seats run
