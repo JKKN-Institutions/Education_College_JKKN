@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { siteConfig } from '@/lib/site-config'
+import { TNTEU_BED_2026_27_LAST_DATE, BED_2027_28_CHECKED_ON } from '@/lib/tnteu-bed-admission-2026-27'
 
 export default function AdmissionHero() {
   return (
@@ -37,9 +38,12 @@ export default function AdmissionHero() {
                 since the CAS 308. Every clause is sourced: no 2027-28 notice found on 2026-11-02;
                 self-financing dates on the college website and Government quota only in
                 Government / aided colleges = G.O.(D) No.144 (18.06.2026); www.tngasa.in = the
-                portal that G.O. names for 2026-27. Change the "as of" date when you re-check. */}
+                portal that G.O. names for 2026-27. Change the "as of" date when you re-check.
+                2026-12-01 (GL6-399): leads with the 2026-27 status for the "b.ed admission 2026" and
+                "... last date" searches - the last date is TNTEU's final circular (06.10.2026), and
+                both dates come from lib/tnteu-bed-admission-2026-27.ts. */}
             <p className="text-sm sm:text-base leading-relaxed mb-6 rounded-lg border-l-4 border-[#7cb983] bg-black/20 p-4" style={{ color: '#ffffff' }}>
-              B.Ed admission 2027-28 in Tamil Nadu has no dates yet (as of 2 November 2026). JKKN College of Education is self-financing, so you apply to the college directly, with no entrance test and no state counselling. Government and aided colleges admit through the state&apos;s online counselling, held on www.tngasa.in in 2026-27.
+              B.Ed admission 2026-27 in Tamil Nadu is closed: TNTEU&apos;s last date for self-financing colleges to complete admissions was {TNTEU_BED_2026_27_LAST_DATE} (<a href="#bed-admission-2026-last-date" className="underline underline-offset-2">see the dates</a>). 2027-28 dates are not out yet (as of {BED_2027_28_CHECKED_ON}). JKKN College of Education is self-financing, so you apply to the college directly, with no entrance test and no state counselling. Government and aided colleges admit through the state&apos;s online counselling, held on www.tngasa.in in 2026-27.
             </p>
 
             <p className="text-sm sm:text-base lg:text-lg leading-relaxed mb-6 sm:mb-8 lg:mb-12" style={{ color: 'rgba(255, 255, 255, 0.9)' }}>
