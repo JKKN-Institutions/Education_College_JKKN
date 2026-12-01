@@ -47,7 +47,7 @@ export default function LastDate2026() {
                       href={c.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="block mt-1 text-xs text-[#006837] underline underline-offset-2 break-words"
+                      className="flex items-center min-h-[44px] text-xs text-[#006837] underline underline-offset-2 break-words"
                     >
                       Circular No. {c.number} (PDF)
                     </a>
@@ -64,7 +64,7 @@ export default function LastDate2026() {
         </p>
         <p className="mt-3 text-xs text-gray-500 max-w-3xl mx-auto">
           Source:{' '}
-          <a href={TNTEU_CIRCULARS_PAGE} target="_blank" rel="noopener noreferrer" className="underline">
+          <a href={TNTEU_CIRCULARS_PAGE} target="_blank" rel="noopener noreferrer" className="inline-block py-3 underline">
             Tamil Nadu Teachers Education University circulars
           </a>{' '}
           (read {BED_2027_28_CHECKED_ON}). The dates are the last day for colleges to enter admitted students on

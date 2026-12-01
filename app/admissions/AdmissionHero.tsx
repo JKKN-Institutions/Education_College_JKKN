@@ -43,7 +43,7 @@ export default function AdmissionHero() {
                 "... last date" searches - the last date is TNTEU's final circular (06.10.2026), and
                 both dates come from lib/tnteu-bed-admission-2026-27.ts. */}
             <p className="text-sm sm:text-base leading-relaxed mb-6 rounded-lg border-l-4 border-[#7cb983] bg-black/20 p-4" style={{ color: '#ffffff' }}>
-              B.Ed admission 2026-27 in Tamil Nadu is closed: TNTEU&apos;s last date for self-financing colleges to complete admissions was {TNTEU_BED_2026_27_LAST_DATE} (<a href="#bed-admission-2026-last-date" className="underline underline-offset-2">see the dates</a>). 2027-28 dates are not out yet (as of {BED_2027_28_CHECKED_ON}). JKKN College of Education is self-financing, so you apply to the college directly, with no entrance test and no state counselling. Government and aided colleges admit through the state&apos;s online counselling, held on www.tngasa.in in 2026-27.
+              B.Ed admission 2026-27 in Tamil Nadu is closed: TNTEU&apos;s last date for self-financing colleges to complete admissions was {TNTEU_BED_2026_27_LAST_DATE} (<a href="#bed-admission-2026-last-date" className="inline-block py-3 underline underline-offset-2">see the dates</a>). 2027-28 dates are not out yet (as of {BED_2027_28_CHECKED_ON}). JKKN College of Education is self-financing, so you apply to the college directly, with no entrance test and no state counselling. Government and aided colleges admit through the state&apos;s online counselling, held on www.tngasa.in in 2026-27.
             </p>
 
             <p className="text-sm sm:text-base lg:text-lg leading-relaxed mb-6 sm:mb-8 lg:mb-12" style={{ color: 'rgba(255, 255, 255, 0.9)' }}>
