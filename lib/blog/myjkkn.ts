@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { MYJKKN_URL } from '@/lib/blog/config';
+import { withFactCorrections } from '@/lib/blog/fact-corrections';
 
 /**
  * Blog posts read from MyJKKN (Website Blog) instead of this site's own
@@ -97,7 +98,7 @@ function toSitePost(p: ApiPost): SitePost {
     updated_at: p.updated_at,
     tags: p.tags.length ? p.tags.join(', ') : null,
     read_time: p.read_time_minutes ? `${p.read_time_minutes} min read` : null,
-    content: p.content_html ?? '',
+    content: withFactCorrections(p.slug, p.content_html ?? ''),
     sections: null,
     allow_comments: p.allow_comments,
     seo: p.seo,
