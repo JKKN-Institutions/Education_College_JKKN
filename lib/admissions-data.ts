@@ -95,6 +95,11 @@ export interface CourseAdmission {
 // rows below still answer the question - they name who sets each charge and tell the reader to
 // ask - they just stop inventing the amount. A wrong fee is worse than no fee, because a parent
 // budgets on it and finds out at the counter.
+//
+// 2026-12-04: the hostel and bus rows now carry amounts, because they are sourced: the user confirmed
+// the hostel room and mess fees for ALL JKKN colleges on 2026-12-03 (MyJKKN Campus Living > Fee Config),
+// and the same figures plus the Rs 5,500 bus fee are live on https://www.jkkn.ac.in/fee-structure
+// (read 2026-12-04). The other three removed figures stay removed.
 export const FEE_STRUCTURE: FeeBreakdown[] = [
   {
     label: 'Tuition Fee (per year)',
@@ -108,13 +113,13 @@ export const FEE_STRUCTURE: FeeBreakdown[] = [
   },
   {
     label: 'Hostel (Optional)',
-    amount: 'Ask the admission office',
-    note: 'Charged separately from tuition and depends on room and mess option',
+    amount: '₹27,500 - ₹72,500 a year',
+    note: 'Room, by room type. Mess is separate: ₹42,500 or ₹62,500 a year. The same for girls and boys',
   },
   {
     label: 'Transport (Optional)',
-    amount: 'Ask the admission office',
-    note: 'Depends on your route and distance',
+    amount: '₹5,500 a year',
+    note: 'College bus, the same on every route. Ask the admission office for your stop',
   },
 ];
 

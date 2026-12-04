@@ -52,7 +52,7 @@ const checklist: { t: string; d: string; ours: string }[] = [
   {
     t: 'The full two-year cost',
     d: 'Ask for tuition for both years, plus the university exam fee, hostel and transport - not tuition alone.',
-    ours: 'JKKN College of Education: Rs 35,000 a year tuition (Management Quota); hostel and transport are optional and priced by the office.',
+    ours: 'JKKN College of Education: Rs 35,000 a year tuition (Management Quota). Optional: college bus Rs 5,500 a year; hostel room Rs 27,500 to Rs 72,500 and mess Rs 42,500 or Rs 62,500 a year.',
   },
   {
     t: 'Admission route',
@@ -222,8 +222,9 @@ export default function BedCollegeNearSalemPage() {
               <li className="flex gap-2">
                 <span className="text-[#7cb983] font-bold flex-none">&#8226;</span>
                 <span>
-                  <strong>College bus and hostel:</strong> the stop and fee depend on your route, so
-                  ask the admission office. See{' '}
+                  <strong>College bus and hostel:</strong> the bus is Rs 5,500 a year on every route; ask
+                  the admission office for your stop. Hostel room Rs 27,500 to Rs 72,500 and mess
+                  Rs 42,500 or Rs 62,500 a year. See{' '}
                   <Link href="/facilities/transport" className="font-semibold text-[#006837] underline underline-offset-2">
                     transport
                   </Link>{' '}

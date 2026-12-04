@@ -2,7 +2,7 @@
 > NCTE Recognised | TNTEU Affiliated
 > Established 2016 | Part of J.K.K. Nattraja Educational Institutions (J.K.K. Rangammal Charitable Trust, registered 1969)
 
-<!-- version: 2026-11-21a -->
+<!-- version: 2026-12-04a -->
 <!-- canonical: https://edu.jkkn.ac.in/ -->
 
 ## About
@@ -45,6 +45,7 @@ This is JKKN **College of Education** (B.Ed teacher training). Not to be confuse
 - B.Ed admission 2027-28 in Tamil Nadu has no dates yet (as of 1 December 2026, per the admissions page); enquiries are open
 - Degree awarded by TNTEU under either route
 - Tuition fee: Rs 35,000 per annum, management quota, charged once in each of the two years. Government-quota fees are As Per Government Norm. University examination fee (TNTEU), hostel and transport are separate. Source: https://edu.jkkn.ac.in/fee-structure
+- Hostel and college bus (optional, charged separately, per year): hostel room Rs 27,500 to Rs 72,500 a year by room type, mess Rs 42,500 or Rs 62,500 a year, the same for girls and boys; college bus Rs 5,500 a year on every route. Source: https://edu.jkkn.ac.in/fee-structure
 - NCTE-sanctioned annual intake: 100 students, recorded in the NCTE order as 2 basic units of 100 students. Source: https://edu.jkkn.ac.in/pdf/NCTE-Approval.pdf
 - Cut-off: no cut-off is published for the JKKN self-financing seats; the admission office confirms the current cut-off on request
 
@@ -89,8 +90,8 @@ J.K.K. Nattraja Educational Institutions (J.K.K. Rangammal Charitable Trust, Est
 - Library: INFLIBNET and National Digital Library (NDL) access
 - Smart classrooms with ICT-enabled teaching
 - Auditorium and seminar halls
-- Hostel (separate for boys and girls)
-- Transport covering Salem, Erode, Namakkal, Tiruchengode
+- Hostel (separate for boys and girls): room Rs 27,500 to Rs 72,500 a year, mess Rs 42,500 or Rs 62,500 a year
+- Transport covering Salem, Erode, Namakkal, Tiruchengode: Rs 5,500 a year on every route
 - Food court, hospital, bank, post office on campus
 - Wi-Fi enabled campus
 - 24/7 ambulance services

@@ -93,7 +93,7 @@ export default function Transport() {
                 Affordable Fees:
               </h2>
               <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-justify" style={{ color: '#4a5568' }}>
-                We offer an affordable fee structure that is calculated based on the distance of the student's residence from the campus. This ensures that our transportation costs are reasonable for everyone.
+                The college bus fee is ₹5,500 a year, the same on every route. Ask the admission office for the stop nearest to you.
               </p>
             </div>
 

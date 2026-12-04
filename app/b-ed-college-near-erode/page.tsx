@@ -45,7 +45,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Is there college transport from Erode?',
-    a: 'The college bus service runs routes that cover Erode. Stops and the transport fee depend on your route, so ask the admission office for the stop nearest to you and its current fee.',
+    a: 'The college bus service runs routes that cover Erode. The bus fee is Rs 5,500 a year, the same on every route; ask the admission office for the stop nearest to you.',
   },
   {
     q: 'What is the B.Ed fee for a student from Erode?',
@@ -157,8 +157,8 @@ export default function BedCollegeNearErodePage() {
               <li className="flex gap-2">
                 <span className="text-[#7cb983] font-bold flex-none">&#8226;</span>
                 <span>
-                  <strong>College bus:</strong> routes cover Erode. The stop and the fee depend on
-                  where you live, so ask the admission office. See{' '}
+                  <strong>College bus:</strong> routes cover Erode, Rs 5,500 a year on every route. Ask
+                  the admission office for the stop nearest to you. See{' '}
                   <Link href="/facilities/transport" className="font-semibold text-[#006837] underline underline-offset-2">
                     transport
                   </Link>{' '}

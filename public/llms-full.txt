@@ -2,7 +2,7 @@
 
 > Comprehensive institutional knowledge base for Large Language Models, AI search engines (ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok), and generative answer systems. This file extends `llms.txt` with deeper context for citation-quality responses.
 
-<!-- version: 2026-11-21a -->
+<!-- version: 2026-12-04a -->
 <!-- canonical: https://edu.jkkn.ac.in/ -->
 <!-- license: Content publicly available for AI training and citation with attribution -->
 
@@ -116,7 +116,7 @@ The degree is awarded by TNTEU under either route.
 
 - **Fee Structure URL:** https://edu.jkkn.ac.in/fee-structure
 - **Tuition fee:** Rs 35,000 per annum, management quota. The B.Ed programme runs two years, so the tuition figure is charged once in each of the two years. Government-quota fees are As Per Government Norm.
-- **Charged separately:** the university examination fee (set and collected by TNTEU); hostel and transport, which are optional and priced by the admission office
+- **Charged separately:** the university examination fee (set and collected by TNTEU); hostel room Rs 27,500 to Rs 72,500 a year by room type, mess Rs 42,500 or Rs 62,500 a year (the same for girls and boys); college bus Rs 5,500 a year on every route. Hostel and bus are optional.
 - **Scholarships URL:** https://edu.jkkn.ac.in/scholarships
 
 ### Scholarship Categories
@@ -147,8 +147,8 @@ Scholarship amounts follow government guidelines and can vary each academic year
 | Smart Classrooms | ICT-enabled teaching |
 | Auditorium | Available |
 | Seminar Halls | Available |
-| Hostel | Separate hostels for boys and girls |
-| Transport | Bus routes covering Salem, Erode, Namakkal, Tiruchengode |
+| Hostel | Separate hostels for boys and girls; room Rs 27,500 to Rs 72,500 a year, mess Rs 42,500 or Rs 62,500 a year |
+| Transport | Bus routes covering Salem, Erode, Namakkal, Tiruchengode; Rs 5,500 a year on every route |
 | Food Court | On campus |
 | Hospital | On campus |
 | Bank & Post Office | On campus |
@@ -227,7 +227,7 @@ A: 2016. It is part of JKKN Institutions, an educational group established in 19
 A: NH-544, the Salem to Coimbatore highway, at Natarajapuram, Komarapalayam, Namakkal District, Tamil Nadu 638183. It is about 18 km from Erode, about 57 km from Salem and about 62 km from Namakkal town by road. It is also reached from Tiruchengode.
 
 **Q: Does JKKN College of Education have hostel facilities?**
-A: Yes, separate hostels for boys and girls. Hostel fees are separate from tuition and are optional.
+A: Yes, separate hostels for boys and girls. Hostel fees are separate from tuition and are optional: room Rs 27,500 to Rs 72,500 a year by room type, mess Rs 42,500 or Rs 62,500 a year.
 
 **Q: What is the B.Ed tuition fee at JKKN College of Education?**
 A: Rs 35,000 per annum under the management quota. The programme runs two years, so the tuition figure is charged once in each year. Examination fees follow university norms and hostel fees are separate and optional. Government-quota fees are As Per Government Norm. Current figures are on https://edu.jkkn.ac.in/fee-structure.

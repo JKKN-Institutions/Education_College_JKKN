@@ -63,7 +63,7 @@ export const allFaqs: FaqItem[] = [
   {
     category: 'campus',
     question: 'Is hostel facility available for B.Ed students?',
-    answer: 'Yes, separate hostel facilities are available for both male and female students within the JKKN campus. The hostels provide comfortable accommodation, nutritious food, Wi-Fi connectivity, 24/7 security, laundry service, and a conducive environment for academic pursuits.',
+    answer: 'Yes, separate hostel facilities are available for both male and female students within the JKKN campus. The hostels provide comfortable accommodation, nutritious food, Wi-Fi connectivity, 24/7 security, laundry service, and a conducive environment for academic pursuits. Room fee is ₹27,500 to ₹72,500 a year by room type, and mess is separate: ₹42,500 or ₹62,500 a year.',
   },
   {
     category: 'campus',

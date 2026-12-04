@@ -5,6 +5,7 @@ import HostelTabs from './HostelTabs';
 
 const boysHostelFeatures = [
   'Our hostel is situated within the campus premises, offering easy access to classes and a hassle-free commute for students.',
+  'Room fee: ₹27,500 to ₹72,500 a year by room type. Mess is separate: ₹42,500 or ₹62,500 a year. The same for girls and boys.',
   'We offer well-maintained single and shared rooms that are spacious and well-ventilated.',
   'Our hostel is equipped with all the necessary amenities to cater to the needs of our residents.',
   'At JKKN, we understand the importance of academics, and hence provide a peaceful and quiet environment that is conducive to studying.',
@@ -18,6 +19,7 @@ const boysHostelFeatures = [
 
 const girlsHostelFeatures = [
   'Our girls\' hostel is designed to provide modern facilities that ensure a comfortable and enjoyable stay for our female students.',
+  'Room fee: ₹27,500 to ₹72,500 a year by room type. Mess is separate: ₹42,500 or ₹62,500 a year. The same for girls and boys.',
   'The hostel offers spacious and well-ventilated rooms equipped with comfortable beds, study tables, and ample storage space.',
   'Each room is designed for privacy and equipped with its own bathroom.',
   'The hostel has 24×7 electricity and water supply to ensure that our students are never left in the dark or without water.',

@@ -123,8 +123,8 @@ export default function FeeStructurePage() {
               What Is Charged Separately
             </h2>
             <p className="text-sm text-gray-700 leading-relaxed mb-5">
-              The figure above is the college tuition fee. These are billed by someone else, or
-              depend on choices you make, so we do not print an amount we cannot stand behind.
+              The figure above is the college tuition fee. The items below are charged separately:
+              the exam fee by the university, and hostel and the college bus only if you choose them.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {[
@@ -136,11 +136,11 @@ export default function FeeStructurePage() {
                 },
                 {
                   t: 'Hostel',
-                  d: 'Optional, and the amount depends on the room and mess option you choose. Ask the admission office for the current figure.',
+                  d: 'Optional. Room ₹27,500 to ₹72,500 a year by room type; mess is separate: ₹42,500 or ₹62,500 a year. The same for girls and boys.',
                 },
                 {
                   t: 'Transport',
-                  d: 'Optional, and priced by route and distance. Ask the admission office for your route.',
+                  d: 'Optional. College bus ₹5,500 a year, the same on every route. Ask the admission office for the stop nearest to you.',
                 },
               ].map((x) => (
                 <div key={x.t} className="rounded-xl border border-gray-200 bg-white p-4">

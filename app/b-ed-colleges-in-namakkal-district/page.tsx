@@ -201,8 +201,9 @@ export default function BedCollegesNamakkalDistrictPage() {
               <li className="flex gap-2">
                 <span className="text-[#7cb983] font-bold flex-none">&#8226;</span>
                 <span>
-                  <strong>College bus and hostel:</strong> the stop and fee depend on your route, so
-                  ask the admission office. See{' '}
+                  <strong>College bus and hostel:</strong> the bus is Rs 5,500 a year on every route; ask
+                  the admission office for your stop. Hostel room Rs 27,500 to Rs 72,500 and mess
+                  Rs 42,500 or Rs 62,500 a year. See{' '}
                   <Link href="/facilities/transport" className="font-semibold text-[#006837] underline underline-offset-2">
                     transport
                   </Link>{' '}
