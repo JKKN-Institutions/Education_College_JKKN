@@ -147,7 +147,7 @@ export const ADMISSION_TIMELINE: TimelineEvent[] = [
     date: 'Announced by the state',
     status: 'upcoming',
     description:
-      'Government and government-aided colleges of education open through the Tamil Nadu B.Ed admission portal. JKKN self-financing seats are open now - apply below.',
+      'Government and government-aided colleges of education open through the Tamil Nadu B.Ed admission portal. JKKN admission for 2026-27 is closed; enquire below for 2027-28.',
   },
   {
     phase: 'Application Deadline',

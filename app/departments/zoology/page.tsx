@@ -935,7 +935,7 @@ export default function ZoologyDepartment() {
             Begin Your Teaching Journey Today
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto" style={{ color: '#ffffff' }}>
-            Join JKKN College of Education and become a part of our legacy in transforming lives through progressive science education. Admissions for 2026-27 academic year are now open.
+            Join JKKN College of Education and become a part of our legacy in transforming lives through progressive science education. Enquiries for 2027-28 are open.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
             <Link href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=edu.jkkn.ac.in&utm_campaign=departments-zoology" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-4 rounded-lg font-semibold transition-transform hover:scale-105"

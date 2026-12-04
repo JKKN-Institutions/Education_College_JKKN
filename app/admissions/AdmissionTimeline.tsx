@@ -12,7 +12,7 @@ import { ADMISSION_DATE_SOURCES } from '@/lib/admissions-data'
 // A step number answers "what happens next" without claiming to know when.
 export default function AdmissionTimeline() {
   const milestones = [
-    { month: '1', title: 'Applications Open', description: 'JKKN self-financing seats are open now. The state route opens on the Tamil Nadu B.Ed admission notification', status: 'upcoming' },
+    { month: '1', title: 'Applications Open', description: 'Enquiries for 2027-28 are open at JKKN. The state route opens on the Tamil Nadu B.Ed admission notification', status: 'upcoming' },
     { month: '2', title: 'Document Verification', description: 'Submit documents and complete application review', status: 'upcoming' },
     { month: '3', title: 'Merit List', description: 'Ranked on degree marks - there is no entrance test', status: 'upcoming' },
     { month: '4', title: 'Counselling', description: 'Merit-based counselling and specialization selection', status: 'upcoming' },
@@ -103,7 +103,7 @@ export default function AdmissionTimeline() {
             colleges of education admit through the Government of Tamil Nadu B.Ed admission
             portal - in 2026-27 that was www.tngasa.in, under G.O.(D) No.144. The degree is awarded by Tamil Nadu Teachers Education
             University (TNTEU), which publishes the academic calendar. JKKN self-financing seats run
-            on our own cycle and are open now.
+            on our own cycle; enquiries for 2027-28 are open.
           </p>
           <ul className="space-y-3">
             {ADMISSION_DATE_SOURCES.map((src) => (

@@ -106,7 +106,7 @@ const FAQS = [
   },
   {
     q: 'What B.Ed can I actually apply for at JKKN right now?',
-    a: 'The two-year B.Ed, in any of its 10 teaching subjects: Tamil, English, Mathematics, Physical Science, Biological Science, Social Science, History, Economics, Commerce and Accountancy, and Computer Science. Self-financing seats are open now and you apply to the college directly.',
+    a: 'The two-year B.Ed, in any of its 10 teaching subjects: Tamil, English, Mathematics, Physical Science, Biological Science, Social Science, History, Economics, Commerce and Accountancy, and Computer Science. Admission for 2026-27 is closed. Enquiries for 2027-28 are open, and you apply to the college directly.',
   },
 ]
 
@@ -179,7 +179,7 @@ export default function OneYearBEdPage() {
                 'The two-year B.Ed, in 10 teaching subjects',
                 'NCTE-recognised',
                 'Affiliated to Tamil Nadu Teachers Education University (TNTEU), which awards the degree',
-                'Self-financing seats are open now - you apply to the college directly, with no state merit list to wait for',
+                'Enquiries for 2027-28 are open - you apply to the college directly, with no state merit list to wait for',
               ].map((t) => (
                 <li key={t} className="flex gap-3 text-sm sm:text-base text-gray-700">
                   <span className="text-[#7cb983] font-bold flex-none">&#8226;</span>
@@ -342,7 +342,7 @@ export default function OneYearBEdPage() {
               If You Want to Start Teaching Sooner
             </h2>
             <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
-              The two-year B.Ed is open now and does not depend on any announcement. If you would
+              Enquiries for the two-year B.Ed 2027-28 are open and do not depend on any announcement. If you would
               rather wait for a shorter route, that is a reasonable choice &mdash; call our
               admission office and we will tell you what we know and what we do not.
             </p>

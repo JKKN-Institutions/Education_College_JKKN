@@ -376,7 +376,7 @@ export default async function CourseAdmissionPage({
                   state sets these dates, so each step now names WHO announces it. */}
               <p className="mx-auto max-w-3xl text-sm sm:text-base text-gray-600">
                 Under the 2026-27 Tamil Nadu guidelines, a self-financing college such as JKKN announces its own admission dates on its website; Government and Government-Aided college dates come from the state notification. Each
-                step below names who announces it. JKKN self-financing seats are open now.
+                step below names who announces it. Admission for 2026-27 is closed; enquiries for 2027-28 are open.
               </p>
             </div>
 
@@ -416,7 +416,7 @@ export default async function CourseAdmissionPage({
                 Government and government-aided colleges of education admit through the Government
                 of Tamil Nadu B.Ed admission portal. The degree is awarded by Tamil Nadu Teachers
                 Education University (TNTEU), which publishes the academic calendar. JKKN
-                self-financing seats run on our own cycle and are open now.
+                self-financing seats run on our own cycle; enquiries for 2027-28 are open.
               </p>
               <ul className="space-y-3">
                 {ADMISSION_DATE_SOURCES.map((src) => (
@@ -705,7 +705,7 @@ export default async function CourseAdmissionPage({
                     Ready to join {data.fullName}?
                   </h2>
                   <p className="text-white/90 text-sm sm:text-base max-w-xl">
-                    NCTE-sanctioned intake is {data.totalSeats} students a year across all 10 teaching subjects. Applications for the 2026-27 academic year are open now.
+                    NCTE-sanctioned intake is {data.totalSeats} students a year across all 10 teaching subjects. Enquiries for 2027-28 are open.
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">

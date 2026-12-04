@@ -46,7 +46,7 @@ export default function AdmissionRoutes() {
       body:
         'You apply to the college directly. There is no state merit list to wait for, and you can hold a JKKN application open while the government process runs.',
       points: [
-        'Apply any time - our seats are open now',
+        'Enquire any time - 2027-28 enquiries are open',
         'No waiting on a central allotment',
         'JKKN College of Education is NCTE-recognised and affiliated to TNTEU',
       ],

@@ -1783,7 +1783,7 @@ export default async function Home() {
                 Begin Your Journey as a Future Educator
               </h2>
               <p className="text-sm sm:text-base lg:text-lg text-gray-600 mb-6 sm:mb-8">
-                Take the first step towards a fulfilling career in education. Our admission process is simple, transparent, and supportive. Under the 2026-27 Tamil Nadu guidelines a self-financing college announces its own admission dates on its website - we publish a date here only once it is fixed. JKKN self-financing seats are open now.
+                Take the first step towards a fulfilling career in education. Our admission process is simple, transparent, and supportive. Under the 2026-27 Tamil Nadu guidelines a self-financing college announces its own admission dates on its website - we publish a date here only once it is fixed. Admission for 2026-27 is closed; enquiries for 2027-28 are open.
               </p>
 
               {/* Timeline */}

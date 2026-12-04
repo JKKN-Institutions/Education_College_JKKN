@@ -134,7 +134,7 @@ const FAQS = [
   },
   {
     q: 'Can I apply to JKKN while I wait for the TNTEU process?',
-    a: 'Yes. JKKN self-financing seats run on our own cycle and are open now, and applying to us does not stop you applying through the government route. Most applicants do both.',
+    a: 'Yes. JKKN self-financing seats run on our own cycle, 2027-28 enquiries are open, and applying to us does not stop you applying through the government route. Most applicants do both.',
   },
 ]
 
