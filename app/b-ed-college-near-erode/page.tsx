@@ -56,6 +56,10 @@ const faqs: { q: string; a: string }[] = [
     a: 'Tamil Nadu has two B.Ed admission routes. For JKKN self-financing seats you apply to the college directly, online or at the admission office, and there is no state merit list to wait for. You can keep this application open while the government counselling process runs.',
   },
   {
+    q: 'What if I do not get a government B.Ed seat?',
+    a: 'Apply to JKKN College of Education at the same time. Government and government-aided seats come only through the state counselling; for JKKN self-financing seats you apply to the college directly, without waiting for the state merit list. Tuition is Rs 35,000 a year under the Management Quota. Keep both applications open until the state allotment is out.',
+  },
+  {
     q: 'Is JKKN College of Education the same as Annai J.K.K. Sampoorani Ammal College of Education?',
     a: 'No. Annai J.K.K. Sampoorani Ammal College of Education is a separate college at T.N. Palayam, Gobichettipalayam taluk, Erode district, run by a different trust (the JKKM group). It is not part of JKKN. JKKN College of Education is at Komarapalayam, Namakkal district.',
   },

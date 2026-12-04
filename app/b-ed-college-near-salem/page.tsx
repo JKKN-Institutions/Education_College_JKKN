@@ -91,6 +91,10 @@ const faqs: { q: string; a: string }[] = [
     q: 'How do I check whether a B.Ed college is recognised?',
     a: 'Check that the college is recognised by NCTE for your year of admission and that it appears on the TNTEU affiliated-colleges list for its district. A degree from a college that is not recognised is not accepted for teaching jobs.',
   },
+  {
+    q: 'What if I do not get a government B.Ed seat?',
+    a: 'Apply to JKKN College of Education at the same time. Government and government-aided seats come only through the state counselling; for JKKN self-financing seats you apply to the college directly, without waiting for the state merit list. Tuition is Rs 35,000 a year under the Management Quota. Keep both applications open until the state allotment is out.',
+  },
 ];
 
 const facts: { label: string; value: string; detail: string }[] = [
