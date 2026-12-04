@@ -383,7 +383,7 @@ export default async function Home() {
                   sourcePage="call-gate-home-hero"
                   intent="call"
                   fallbackHref="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=edu.jkkn.ac.in&utm_campaign=home"
-                  fallbackLabel="Apply Now for 2026-27"
+                  fallbackLabel="Enquire for 2027-28"
                   className="w-full bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200 text-center text-base min-h-[44px]"
                 >
                   Call Counsellor

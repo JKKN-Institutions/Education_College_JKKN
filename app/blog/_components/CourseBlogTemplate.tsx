@@ -638,10 +638,10 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
               <div className="bg-[#FBFBEE] border border-[#7cb983]/40 rounded-xl p-5">
                 <div className="flex items-center gap-1.5 mb-2">
                   <span className="w-2 h-2 rounded-full bg-green-500" />
-                  <span className="text-green-600 text-xs font-bold uppercase tracking-wide">Open</span>
+                  <span className="text-green-600 text-xs font-bold uppercase tracking-wide">Enquiry open</span>
                 </div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">B.Ed {data.subject} Admission 2026</h4>
-                <p className="text-gray-500 text-xs mb-4">Limited seats at JKKN College of Education, Komarapalayam</p>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">B.Ed {data.subject} Admission 2027-28</h4>
+                <p className="text-gray-500 text-xs mb-4">NCTE recognised, TNTEU affiliated - JKKN College of Education, Komarapalayam</p>
                 <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=edu.jkkn.ac.in&utm_campaign=blog-components-courseblogtemplate" target="_blank" rel="noopener noreferrer" className="block w-full bg-[#006837] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#004d28] transition-colors text-center">
                   Apply Now →
                 </a>
