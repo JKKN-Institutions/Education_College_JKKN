@@ -100,6 +100,9 @@ export interface CourseAdmission {
 // the hostel room and mess fees for ALL JKKN colleges on 2026-12-03 (MyJKKN Campus Living > Fee Config),
 // and the same figures plus the Rs 5,500 bus fee are live on https://www.jkkn.ac.in/fee-structure
 // (read 2026-12-04). The other three removed figures stay removed.
+/** Fees stay labelled 2026-27 until the college announces the next ones (2026-12-23). */
+export const NEXT_YEAR_FEE_NOTE = 'Fees for 2027-28 will be added here when they are announced.';
+
 export const FEE_STRUCTURE: FeeBreakdown[] = [
   {
     label: 'Tuition Fee (per year)',
@@ -194,7 +197,7 @@ export const ADMISSION_TIMELINE: TimelineEvent[] = [
 // assumed from its name - see the CORRECTION note above for why that rule now exists here.
 export const ADMISSION_DATE_SOURCES = [
   {
-    label: 'Tamil Nadu B.Ed Admission 2026 - the state portal',
+    label: 'Tamil Nadu B.Ed admission - the state portal (2026-27 cycle)',
     href: 'https://bed26status.tnbed.co.in/',
     note: 'Government of Tamil Nadu. Application status, counselling and grievance for the state route.',
   },

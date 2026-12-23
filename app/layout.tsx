@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     'NCTE approved B.Ed college',
     'TNTEU affiliated college',
     'Bachelor of Education Tamil Nadu',
-    'B.Ed admission 2026',
+    'B.Ed admission 2027-28',
     'teacher training college Namakkal',
   ],
   icons: {

@@ -11,6 +11,7 @@ import {
   ADMISSIONS_DATA,
   COURSE_SLUGS,
   FEE_STRUCTURE,
+  NEXT_YEAR_FEE_NOTE,
   ADMISSION_TIMELINE,
   ADMISSION_DATE_SOURCES,
   DOCUMENTS_REQUIRED,
@@ -45,13 +46,13 @@ export async function generateMetadata({
   }
 
   return seoMetadata(
-    `${data.fullName} Admission 2026-27`,
+    `${data.fullName} Admission 2027-28`,
     `Apply for ${data.fullName} admission at JKKN College of Education, Namakkal. NCTE approved and TNTEU affiliated. Check eligibility, fees and the application process.`,
     `/admissions/${data.slug}`,
     {
       keywords: [
         `${data.fullName} admission`,
-        `${data.fullName} 2026`,
+        `${data.fullName} 2027`,
         `${data.fullName} JKKN`,
         `${data.fullName} Namakkal`,
         `B.Ed ${data.name} admission`,
@@ -97,7 +98,6 @@ export default async function CourseAdmissionPage({
       category: 'Admission',
       url: `https://edu.jkkn.ac.in/admissions/${data.slug}`,
       availability: 'https://schema.org/InStock',
-      validFrom: '2026-03-01',
     },
   };
 
@@ -332,6 +332,7 @@ export default async function CourseAdmissionPage({
               <p className="text-sm sm:text-base text-gray-600 max-w-2xl mx-auto">
                 As per Tamil Nadu Government norms — Scholarships available for eligible candidates
               </p>
+              <p className="mt-2 text-sm sm:text-base text-gray-600 max-w-2xl mx-auto">{NEXT_YEAR_FEE_NOTE}</p>
             </div>
 
             <div className="overflow-x-auto rounded-xl shadow-md">
@@ -366,7 +367,7 @@ export default async function CourseAdmissionPage({
           <div className="mx-auto max-w-7xl">
             <div className="text-center mb-10">
               <span className="inline-block bg-[#7cb983] text-white px-4 py-1.5 rounded-full text-xs font-semibold mb-3">
-                ADMISSION STEPS 2026-27
+                ADMISSION STEPS 2027-28
               </span>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#002309] mb-3">
                 How {data.fullName} Admission Works
@@ -410,7 +411,7 @@ export default async function CourseAdmissionPage({
                 six invented dates that rendered on this page and 13 sibling course pages. */}
             <div className="mt-10 rounded-2xl border border-[#7cb983]/30 bg-white p-5 sm:p-7">
               <h3 className="text-lg sm:text-xl font-bold text-[#006837] mb-2">
-                Where the 2026-27 Dates Are Officially Published
+                Where the 2027-28 Dates Will Be Officially Published
               </h3>
               <p className="text-sm text-gray-600 mb-5">
                 Government and government-aided colleges of education admit through the Government

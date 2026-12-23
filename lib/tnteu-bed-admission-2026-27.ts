@@ -68,4 +68,4 @@ export const TNTEU_BED_2026_27_CIRCULARS: TnteuCircular[] = [
 export const TNTEU_BED_2026_27_LAST_DATE = '22 October 2026'
 
 /** The date this page last checked for a 2027-28 notice. Change it every time you re-check. */
-export const BED_2027_28_CHECKED_ON = '1 December 2026'
+export const BED_2027_28_CHECKED_ON = '23 December 2026'

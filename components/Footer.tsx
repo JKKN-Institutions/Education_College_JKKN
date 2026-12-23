@@ -186,7 +186,7 @@ const Footer = () => {
         {/* Bottom Copyright Section */}
         <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-white/30">
           <p className="text-center text-xs sm:text-sm px-4">
-            © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+            © {Math.max(2027, new Date().getFullYear())} {siteConfig.name}. All rights reserved.
           </p>
         </div>
       </div>

@@ -3,6 +3,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 import { seoMetadata } from '@/lib/seo-metadata';
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admissions-data';
 
 export const metadata = seoMetadata(
   'Fee Structure',
@@ -52,6 +53,7 @@ export default function FeeStructurePage() {
             <p className="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto">
               Annual fee structure for the 2-year B.Ed programme at JKKN College of Education, Namakkal, for the 2026-27 academic year.
             </p>
+            <p className="mt-2 text-gray-600 text-sm sm:text-base max-w-2xl mx-auto">{NEXT_YEAR_FEE_NOTE}</p>
           </div>
 
           {/* Fee Table */}
@@ -216,7 +218,7 @@ export default function FeeStructurePage() {
               href="/admissions"
               className="inline-block bg-[#006837] text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-[#7cb983] transition-colors"
             >
-              B.Ed admission 2026-27
+              B.Ed admission 2027-28
             </Link>
           </section>
 

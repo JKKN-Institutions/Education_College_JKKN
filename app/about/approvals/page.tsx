@@ -117,7 +117,7 @@ const faqs = [
     a: 'The AISHE code of JKKN College of Education is C-57531. The Ministry of Education AISHE directory lists it as J.K.K. Nattraja College of Education, an affiliated, private unaided college in Namakkal district, affiliated to Tamil Nadu Teachers Education University, Chennai.',
   },
   {
-    q: 'What marks do I need for B.Ed admission at JKKN in 2026-27?',
+    q: 'What marks do I need for B.Ed admission at JKKN?',
     also: 'B.Ed ku evlo percentage venum?',
     a: 'For JKKN College of Education, the 2026-27 Tamil Nadu guidelines ask for a U.G. degree in your teaching subject with at least 50% (OC), 45% (BC/BC(M)), 43% (MBC/DNC) or 40% (SC/SC(A)/ST). Economics, Commerce and Political Science need a P.G. degree in the same subject with 50%.',
   },

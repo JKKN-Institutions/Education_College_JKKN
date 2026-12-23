@@ -15,12 +15,12 @@ import EducationEnquiryForm from "@/components/lead/EducationEnquiryForm";
 export const metadata: Metadata = {
   title: 'JKKN College of Education | NCTE Approved B.Ed College Namakkal',
   description:
-    'NCTE recognised, TNTEU affiliated B.Ed college at Komarapalayam, Namakkal: 100 seats, 10 teaching subjects, ₹35,000 a year tuition. Admissions 2026-27.',
+    'NCTE recognised, TNTEU affiliated B.Ed college at Komarapalayam, Namakkal: 100 seats, 10 teaching subjects, 2026-27 tuition ₹35,000 a year. Admissions 2027-28.',
   alternates: { canonical: 'https://edu.jkkn.ac.in' },
   openGraph: {
     title: 'JKKN College of Education | NCTE Approved B.Ed College Namakkal',
     description:
-      'NCTE recognised, TNTEU affiliated B.Ed college in Namakkal district: 100 seats, 10 teaching subjects, ₹35,000 a year. Admissions 2026-27.',
+      'NCTE recognised, TNTEU affiliated B.Ed college in Namakkal district: 100 seats, 10 teaching subjects, 2026-27 tuition ₹35,000 a year. Admissions 2027-28.',
     url: 'https://edu.jkkn.ac.in',
     type: 'website',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'JKKN College of Education | NCTE Approved B.Ed College Namakkal',
     description:
-      'NCTE recognised, TNTEU affiliated B.Ed college in Namakkal district: 100 seats, 10 teaching subjects, ₹35,000 a year. Admissions 2026-27.',
+      'NCTE recognised, TNTEU affiliated B.Ed college in Namakkal district: 100 seats, 10 teaching subjects, 2026-27 tuition ₹35,000 a year. Admissions 2027-28.',
     images: ['https://edu.jkkn.ac.in/images/og-default.png'],
   },
 };
@@ -1777,7 +1777,7 @@ export default async function Home() {
             {/* Left Content */}
             <div>
               <span className="inline-block bg-[#7cb983] text-white px-4 sm:px-6 py-1.5 sm:py-2 rounded-full font-semibold text-xs sm:text-sm mb-4 sm:mb-6">
-                ADMISSIONS 2026-27
+                ADMISSIONS 2027-28
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#006837] mb-4 sm:mb-6">
                 Begin Your Journey as a Future Educator

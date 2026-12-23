@@ -37,9 +37,10 @@ import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 // its own query buys a bounce, not an admission. Add the date block when the office confirms.
 // 2026-12-01 (GL6-399): the 2026-27 cycle's last date is now on the page (LastDate2026), read from
 // TNTEU's own circulars - a university document, not a college date. JKKN's own 2027-28 dates still
-// wait for the office; the title stays "2026" until February 2027 (user decision 2026-11-02).
+// wait for the office. 2026-12-23: the user asked for the year change, so the title leads with "2027-28" and
+// still keeps "2026" (user decision 2026-11-02: 2026 stays in the title until February 2027).
 export const metadata = seoMetadata(
-    'B.Ed Admission & Counselling 2026 Tamil Nadu - JKKN College',
+    'B.Ed Admission 2027-28 & Counselling 2026 Tamil Nadu - JKKN',
     // GL6-399 (2026-12-01, user D1 = A): the snippet answers the "last date" searches; "NCTE approved"
     // stays in metadata by the user's 2026-11-21 rule. Was: "B.Ed admission & counselling 2026-27 in
     // Tamil Nadu at JKKN College of Education, Namakkal. Eligibility, fees, 10 subjects. NCTE approved,
@@ -49,9 +50,10 @@ export const metadata = seoMetadata(
   {
     absolute: true,
     keywords: [
-      'B.Ed admission 2026',
+      'B.Ed admission 2027-28',
+      'B.Ed admission 2026 last date',
       'B.Ed counselling 2026 Tamil Nadu',
-      'TN B.Ed counselling 2026',
+      'TN B.Ed counselling 2027',
       'JKKN College of Education admission',
       'B.Ed Namakkal',
       'B.Ed Tamil Nadu',
@@ -119,7 +121,7 @@ const faqSchema = {
       name: 'When does B.Ed admission 2027 start in Tamil Nadu?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "No 2027-28 date is announced yet (as of 1 December 2026). For 2026-27, the state issued its B.Ed admission guidelines, G.O.(D) No.144, on 18 June 2026, and the last date came by press release. JKKN self-financing seats follow the college's own dates - call +91 9345855001.",
+        text: "No 2027-28 date is announced yet (as of 23 December 2026). For 2026-27, the state issued its B.Ed admission guidelines, G.O.(D) No.144, on 18 June 2026, and the last date came by press release. JKKN self-financing seats follow the college's own dates - call +91 9345855001.",
       },
     },
     // GL6-399 (2026-12-01): same words as AdmissionFAQ.tsx; source TNTEU circulars (lib/tnteu-bed-admission-2026-27.ts).
@@ -128,7 +130,7 @@ const faqSchema = {
       name: 'What was the last date for B.Ed admission 2026 in Tamil Nadu?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "For a TNTEU-affiliated self-financing college, the last date to complete 2026-27 B.Ed admissions was 22 October 2026. The first last date, 4 September 2026, was extended four times, and TNTEU's final circular (06.10.2026) allowed no further extension. Government and government-aided colleges admitted through the state counselling on www.tngasa.in. 2027-28 dates are not out yet (as of 1 December 2026).",
+        text: "For a TNTEU-affiliated self-financing college, the last date to complete 2026-27 B.Ed admissions was 22 October 2026. The first last date, 4 September 2026, was extended four times, and TNTEU's final circular (06.10.2026) allowed no further extension. Government and government-aided colleges admitted through the state counselling on www.tngasa.in. 2027-28 dates are not out yet (as of 23 December 2026).",
       },
     },
     {

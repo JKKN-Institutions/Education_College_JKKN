@@ -97,7 +97,7 @@ export default function StateCounsellingSteps() {
           <a href={PROCEDURE_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#006837] underline underline-offset-2">
             TNGASAEDU-2026 application procedure
           </a>
-          . The 2027-28 notification is not out yet (as of 1 December 2026) and may change the
+          . The 2027-28 notification is not out yet (as of 23 December 2026) and may change the
           portal, the fee or the steps.
         </p>
       </div>
