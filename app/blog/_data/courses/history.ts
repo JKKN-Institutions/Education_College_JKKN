@@ -6,10 +6,10 @@ export const historyBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in History',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed History 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed History 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed History 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed History 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed History specialization 2026 — eligibility, TNTEU syllabus, career as History teacher, UPSC History optional coaching, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed History specialization 2027 — eligibility, TNTEU syllabus, career as History teacher, UPSC History optional coaching, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed history', 'b.ed history course', 'b.ed history eligibility', 'b.ed history syllabus',
     'history teacher career', 'cbse history teacher salary', 'upsc history optional',
@@ -143,7 +143,7 @@ export const historyBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed History offers a strong salary range with UPSC coaching providing the highest earning ceiling. The 2026 landscape:',
+      'B.Ed History offers a strong salary range with UPSC coaching providing the highest earning ceiling. The salary landscape:',
     rows: [
       { role: 'Government BT (Social Science) — History', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (History)', experience: 'Entry — with M.A. History', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -208,7 +208,7 @@ export const historyBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed History', 'History Teacher', 'CBSE History Teacher', 'UPSC History Faculty', 'Civil Services Coaching', '2026 Admissions'],
+  tags: ['B.Ed History', 'History Teacher', 'CBSE History Teacher', 'UPSC History Faculty', 'Civil Services Coaching', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-social-science-2026', subject: 'Social Science' },

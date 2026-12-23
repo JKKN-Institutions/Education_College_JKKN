@@ -22,18 +22,18 @@ const tocItems = [
   { id: 'what-is-bed', label: 'What is B.Ed? Course Overview' },
   { id: 'eligibility', label: 'B.Ed Eligibility Criteria' },
   { id: 'curriculum', label: 'B.Ed Course Curriculum' },
-  { id: 'admission-routes', label: 'Two Admission Routes 2026' },
+  { id: 'admission-routes', label: 'Two Admission Routes 2027-28' },
   { id: 'fee-structure', label: 'B.Ed Fee Structure' },
   { id: 'career-scope', label: 'Career Scope After B.Ed' },
   { id: 'why-jkkn', label: 'Why Choose JKKN College of Education?' },
-  { id: 'admission-process', label: 'Admission Process 2026' },
+  { id: 'admission-process', label: 'Admission Process 2027-28' },
   { id: 'faq', label: 'Frequently Asked Questions' },
 ];
 
 const popularPosts = [
   {
     category: 'Exam Prep',
-    title: 'How to Crack TNTET 2026: Complete Study Plan & Strategy',
+    title: 'How to Crack TNTET: Complete Study Plan & Strategy',
     date: 'Feb 12, 2026',
   },
   {
@@ -43,7 +43,7 @@ const popularPosts = [
   },
   {
     category: 'Teaching Careers',
-    title: 'Top 10 Career Options After B.Ed in India [2026 Updated]',
+    title: 'Top 10 Career Options After B.Ed in India 2027',
     date: 'Feb 18, 2026',
   },
 ];
@@ -75,9 +75,9 @@ const relatedArticles = [
   {
     category: 'Teaching Careers',
     readTime: '10 min',
-    title: 'Top 10 Career Options After B.Ed in India [2026 Updated]',
+    title: 'Top 10 Career Options After B.Ed in India 2027',
     description:
-      'From school teaching to curriculum development, ed-tech to school administration — discover the best career paths open to B.Ed graduates in 2026...',
+      'From school teaching to curriculum development, ed-tech to school administration — discover the best career paths open to B.Ed graduates in 2027...',
     date: 'Feb 18, 2026',
     Icon: Briefcase,
     gradient: 'from-[#6ba872] to-[#002309]',
@@ -201,11 +201,11 @@ export default function BlogDetailPage() {
         data={{
           '@context': 'https://schema.org',
           '@type': 'Article',
-          headline: 'B.Ed Admission 2026 in Tamil Nadu: Eligibility, Process & Key Dates',
-          description: 'Guide to B.Ed admission 2026 in Tamil Nadu — eligibility, the two admission routes, fees, career scope, and how JKKN College of Education admits students.',
+          headline: 'B.Ed Admission 2027-28 in Tamil Nadu: Eligibility, Process & Key Dates',
+          description: 'Guide to B.Ed admission 2027-28 in Tamil Nadu — eligibility, the two admission routes, fees, career scope, and how JKKN College of Education admits students.',
           image: 'https://edu.jkkn.ac.in/images/og-default.png',
           datePublished: '2026-02-20',
-          dateModified: '2026-10-01',
+          dateModified: '2026-12-23',
           author: {
             '@type': 'Organization',
             name: 'JKKN College of Education',
@@ -244,7 +244,7 @@ export default function BlogDetailPage() {
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://edu.jkkn.ac.in' },
             { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://edu.jkkn.ac.in/blog' },
-            { '@type': 'ListItem', position: 3, name: 'B.Ed Admission 2026 in Tamil Nadu' },
+            { '@type': 'ListItem', position: 3, name: 'B.Ed Admission 2027-28 in Tamil Nadu' },
           ],
         }}
       />
@@ -267,7 +267,7 @@ export default function BlogDetailPage() {
 
         {/* Title */}
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
-          B.Ed Admission 2026 in Tamil Nadu: Eligibility, Process &amp; Key Dates
+          B.Ed Admission 2027-28 in Tamil Nadu: Eligibility, Process &amp; Key Dates
         </h1>
 
         {/* Author row */}
@@ -288,7 +288,7 @@ export default function BlogDetailPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
         <div className="w-full rounded-2xl bg-gradient-to-br from-[#7cb983] via-[#6ba872] to-[#006837] flex flex-col items-center justify-center py-16 sm:py-20 gap-3">
           <BookOpen className="w-12 h-12 text-white" strokeWidth={1.5} />
-          <p className="text-white font-semibold text-lg">B.Ed Admission Guide 2026 — Featured Image</p>
+          <p className="text-white font-semibold text-lg">B.Ed Admission Guide 2027 — Featured Image</p>
           <p className="text-white/70 text-sm">JKKN College of Education</p>
         </div>
       </div>
@@ -492,7 +492,7 @@ export default function BlogDetailPage() {
                 on 2026-09-04 (ba03344). The estimated dates were removed because they had no source. */}
             <section id="admission-routes" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Two B.Ed Admission Routes in Tamil Nadu 2026
+                Two B.Ed Admission Routes in Tamil Nadu 2027-28
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 Tamil Nadu has two separate B.Ed admission routes and they do not share an application
@@ -622,7 +622,7 @@ export default function BlogDetailPage() {
                   Ready to Start Your Teaching Career?
                 </h3>
                 <p className="text-white/80 text-sm mb-6 relative z-10">
-                  Apply for B.Ed 2026 at JKKN College of Education — 100 seats, NCTE recognised,
+                  Enquire for B.Ed 2027-28 at JKKN College of Education — 100 seats, NCTE recognised,
                   TNTEU affiliated.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center relative z-10">
@@ -690,7 +690,7 @@ export default function BlogDetailPage() {
             {/* ── Section 8: Admission Process ── */}
             <section id="admission-process" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                B.Ed Admission Process 2026 — Step by Step
+                B.Ed Admission Process 2027-28 — Step by Step
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 There are two routes (see above). For a JKKN self-financing seat, these are the steps:
@@ -790,7 +790,7 @@ export default function BlogDetailPage() {
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-10 border-b border-gray-100">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-gray-500 text-sm font-medium">Tags:</span>
-                {['B.Ed', 'Tamil Nadu', 'TNTEU', 'Admissions 2026', 'Teacher Education'].map((tag) => (
+                {['B.Ed', 'Tamil Nadu', 'TNTEU', 'Admissions 2027', 'Teacher Education'].map((tag) => (
                   <span
                     key={tag}
                     className="bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1 rounded-full hover:bg-gray-200 cursor-pointer transition-colors"

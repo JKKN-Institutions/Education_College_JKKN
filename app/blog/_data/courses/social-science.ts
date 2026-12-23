@@ -6,10 +6,10 @@ export const socialScienceBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Social Science',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Social Science 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Social Science 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Social Science 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Social Science 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Social Science specialization 2026 — eligibility, TNTEU syllabus, career as Social Science teacher, UPSC GS coaching, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Social Science specialization 2027 — eligibility, TNTEU syllabus, career as Social Science teacher, UPSC GS coaching, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed social science', 'b.ed social studies', 'b.ed social science eligibility',
     'social science teacher career', 'cbse social science teacher salary',
@@ -143,7 +143,7 @@ export const socialScienceBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Social Science offers strong salary potential with the highest BT government selection rates plus UPSC GS coaching ceiling. The 2026 landscape:',
+      'B.Ed Social Science offers strong salary potential with the highest BT government selection rates plus UPSC GS coaching ceiling. The salary landscape:',
     rows: [
       { role: 'Government BT (Social Science)', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'CBSE Social Science Teacher (Metro)', experience: 'Entry', salary: '₹30,000–₹60,000' },
@@ -208,7 +208,7 @@ export const socialScienceBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Social Science', 'Social Science Teacher', 'TNTET Social Science', 'BT Social Science', 'UPSC GS Coaching', '2026 Admissions'],
+  tags: ['B.Ed Social Science', 'Social Science Teacher', 'TNTET Social Science', 'BT Social Science', 'UPSC GS Coaching', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-history-2026', subject: 'History' },

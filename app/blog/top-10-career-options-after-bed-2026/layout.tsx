@@ -3,11 +3,11 @@ import { JsonLd } from '@/components/JsonLd';
 import { BreadcrumbJsonLd } from '@/components/BreadcrumbJsonLd';
 
 export const metadata: Metadata = {
-  title: { absolute: "Top 10 Career Options After B.Ed 2026 | JKKN" },
+  title: { absolute: "Top 10 Career Options After B.Ed 2027 | JKKN" },
   description: "Ten routes a B.Ed opens beyond the classroom — government teaching, ed-tech, curriculum design, M.Ed and school leadership.",
   alternates: { canonical: 'https://edu.jkkn.ac.in/blog/top-10-career-options-after-bed-2026' },
   openGraph: {
-    title: 'Top 10 Career Options After B.Ed 2026 | JKKN College of Education',
+    title: 'Top 10 Career Options After B.Ed 2027 | JKKN College of Education',
     description: 'Complete guide to B.Ed career paths — government and private school teaching, ed-tech, counselling, and more.',
     type: 'article',
     url: 'https://edu.jkkn.ac.in/blog/top-10-career-options-after-bed-2026',
@@ -21,11 +21,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         data={{
           '@context': 'https://schema.org',
           '@type': 'Article',
-          headline: 'Top 10 Career Options After B.Ed in 2026',
-          description: 'A comprehensive guide to career paths available after completing B.Ed in 2026 including government teaching, ed-tech, curriculum design, and more.',
+          headline: 'Top 10 Career Options After B.Ed in 2027',
+          description: 'A comprehensive guide to career paths available after completing B.Ed in 2027 including government teaching, ed-tech, curriculum design, and more.',
           image: 'https://edu.jkkn.ac.in/images/og-default.png',
           datePublished: '2026-02-15',
-          dateModified: '2026-03-19',
+          dateModified: '2026-12-23',
           author: {
             '@type': 'Organization',
             name: 'JKKN College of Education',
@@ -44,7 +44,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         items={[
           { name: 'Home', href: '/' },
           { name: 'Blog', href: '/blog' },
-          { name: 'Top 10 Career Options After B.Ed 2026', href: '/blog/top-10-career-options-after-bed-2026' },
+          { name: 'Top 10 Career Options After B.Ed 2027', href: '/blog/top-10-career-options-after-bed-2026' },
         ]}
       />
       {children}

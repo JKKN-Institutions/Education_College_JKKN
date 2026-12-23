@@ -6,10 +6,10 @@ export const zoologyBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Zoology',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Zoology 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Zoology 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Zoology 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Zoology 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Zoology specialization 2026 — eligibility, TNTEU syllabus, career as Biology teacher, NEET coaching options, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Zoology specialization 2027 — eligibility, TNTEU syllabus, career as Biology teacher, NEET coaching options, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed zoology', 'b.ed zoology course', 'b.ed zoology eligibility', 'b.ed zoology syllabus',
     'zoology teacher career', 'biology teacher salary', 'neet zoology faculty',
@@ -143,7 +143,7 @@ export const zoologyBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Zoology offers strong earning potential — especially in NEET coaching where Human Physiology expertise commands premium rates. The 2026 landscape:',
+      'B.Ed Zoology offers strong earning potential — especially in NEET coaching where Human Physiology expertise commands premium rates. The salary landscape:',
     rows: [
       { role: 'Government BT (Science) — Biology', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Zoology)', experience: 'Entry — with M.Sc.', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -208,7 +208,7 @@ export const zoologyBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Zoology', 'Biology Teacher', 'TNTET Biology', 'NEET Biology Faculty', 'Human Physiology', '2026 Admissions'],
+  tags: ['B.Ed Zoology', 'Biology Teacher', 'TNTET Biology', 'NEET Biology Faculty', 'Human Physiology', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-botany-2026', subject: 'Botany' },

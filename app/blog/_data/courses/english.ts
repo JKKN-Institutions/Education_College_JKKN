@@ -6,10 +6,10 @@ export const englishBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in English Language',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed English Course 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed English 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed English Course 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed English 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed English specialization in Tamil Nadu 2026 — eligibility, TNTEU syllabus, career as English teacher, CBSE/ICSE recruiter list, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed English specialization in Tamil Nadu 2027 — eligibility, TNTEU syllabus, career as English teacher, CBSE/ICSE recruiter list, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed english', 'b.ed english course', 'b.ed english eligibility', 'b.ed english syllabus',
     'b.ed english career', 'b.ed english salary', 'english teacher training', 'tntet english',
@@ -189,7 +189,7 @@ export const englishBlogData: CourseBlogData = {
     },
     {
       q: 'How much does a B.Ed English teacher earn in CBSE schools?',
-      a: 'In 2026, entry-level B.Ed English teachers earn ₹30,000–₹60,000 in CBSE schools in Chennai, Bangalore, and Hyderabad. Premium international schools (Oakridge, Inventure, Greenwood) pay ₹40,000–₹1,00,000. Tier-2 city CBSE schools typically offer ₹20,000–₹35,000 starting. Experienced PG English teachers (5+ years, M.A.) earn ₹50,000–₹1,20,000.',
+      a: 'Entry-level B.Ed English teachers earn ₹30,000–₹60,000 in CBSE schools in Chennai, Bangalore, and Hyderabad. Premium international schools (Oakridge, Inventure, Greenwood) pay ₹40,000–₹1,00,000. Tier-2 city CBSE schools typically offer ₹20,000–₹35,000 starting. Experienced PG English teachers (5+ years, M.A.) earn ₹50,000–₹1,20,000.',
     },
     {
       q: 'Can I teach English abroad after B.Ed English from JKKN?',
@@ -209,7 +209,7 @@ export const englishBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed English', 'English Teacher', 'TNTET English', 'CBSE English Teacher', 'IELTS Training', '2026 Admissions'],
+  tags: ['B.Ed English', 'English Teacher', 'TNTET English', 'CBSE English Teacher', 'IELTS Training', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-tamil-2026', subject: 'Tamil' },

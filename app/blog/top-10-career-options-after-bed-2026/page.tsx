@@ -18,26 +18,26 @@ import {
 } from 'lucide-react';
 
 const tocItems = [
-  { id: 'career-landscape', label: 'B.Ed Career Landscape in India 2026' },
+  { id: 'career-landscape', label: 'B.Ed Career Landscape in India 2027' },
   { id: 'government-teacher', label: '1. Government School Teacher' },
   { id: 'private-school', label: '2. Private & CBSE School Teacher' },
   { id: 'ed-tech', label: '3. Ed-Tech & Online Teaching' },
   { id: 'higher-education', label: '4. M.Ed & Higher Education' },
   { id: 'admin-roles', label: '5. School Administration' },
   { id: 'more-careers', label: '6–10. More Career Paths' },
-  { id: 'salary-comparison', label: 'Salary Comparison 2026' },
+  { id: 'salary-comparison', label: 'Salary Comparison 2027' },
   { id: 'faq', label: 'Frequently Asked Questions' },
 ];
 
 const popularPosts = [
   {
     category: 'B.Ed Admissions',
-    title: 'B.Ed Admission 2026 in Tamil Nadu: Eligibility, Process & Key Dates',
+    title: 'B.Ed Admission 2027-28 in Tamil Nadu: Eligibility, Process & Key Dates',
     date: 'Feb 20, 2026',
   },
   {
     category: 'Exam Prep',
-    title: 'How to Crack TNTET 2026: Complete Study Plan & Strategy',
+    title: 'How to Crack TNTET: Complete Study Plan & Strategy',
     date: 'Feb 12, 2026',
   },
   {
@@ -61,7 +61,7 @@ const faqs = [
     a: 'No. For college-level teaching, you need a minimum of M.Ed (Master of Education) for education departments, or a Master\'s degree with NET/SET qualification for other subjects. After M.Ed and NET/SET clearance, you can apply for Assistant Professor positions in B.Ed and D.El.Ed colleges. A Ph.D further strengthens academic career prospects.',
   },
   {
-    q: 'Which B.Ed specialization has the most career opportunities in 2026?',
+    q: 'Which B.Ed specialization has the most career opportunities in 2027?',
     a: 'Mathematics, Science (Physics/Chemistry/Biology), and Computer Science B.Ed specializations have the highest demand in both government and private schools. Tamil and English language specialists are also consistently in demand. Commerce and Social Science specializations offer strong placement in CBSE and ICSE schools in urban areas.',
   },
   {
@@ -74,9 +74,9 @@ const relatedArticles = [
   {
     category: 'B.Ed Admissions',
     readTime: '12 min',
-    title: 'B.Ed Admission 2026 in Tamil Nadu: Eligibility, Process & Key Dates',
+    title: 'B.Ed Admission 2027-28 in Tamil Nadu: Eligibility, Process & Key Dates',
     description:
-      'Detailed breakdown of the B.Ed admission process in Tamil Nadu — eligibility, TNTEU affiliation, application steps, and important deadlines for 2026...',
+      'Detailed breakdown of the B.Ed admission process in Tamil Nadu — eligibility, TNTEU affiliation, application steps, and where the dates are announced...',
     date: 'Feb 20, 2026',
     Icon: FileText,
     gradient: 'from-[#7cb983] to-[#006837]',
@@ -84,7 +84,7 @@ const relatedArticles = [
   {
     category: 'B.Ed Specializations',
     readTime: '14 min',
-    title: 'Choosing the Right B.Ed Specialization: A Complete Guide for 2026',
+    title: 'Choosing the Right B.Ed Specialization: A Complete Guide for 2027',
     description:
       'Science, Commerce, Languages or Social Science — how to pick the right B.Ed specialization based on your graduation subject and career goals...',
     date: 'Feb 15, 2026',
@@ -94,7 +94,7 @@ const relatedArticles = [
   {
     category: 'Exam Prep',
     readTime: '11 min',
-    title: 'How to Crack TNTET 2026: Complete Study Plan & Strategy',
+    title: 'How to Crack TNTET: Complete Study Plan & Strategy',
     description:
       'A comprehensive TNTET preparation guide with paper-wise strategy, recommended books, important topics, and time management tips for aspiring teachers...',
     date: 'Feb 12, 2026',
@@ -207,7 +207,7 @@ export default function BlogDetailPage() {
         </div>
 
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
-          Top 10 Career Options After B.Ed in India [2026 Updated]
+          Top 10 Career Options After B.Ed in India 2027
         </h1>
 
         <div className="flex items-center gap-3">
@@ -256,14 +256,14 @@ export default function BlogDetailPage() {
                 <strong>Ed-Tech educator</strong>, <strong>M.Ed &amp; academic career</strong>,
                 and <strong>school administration</strong>. With India&apos;s education sector
                 growing at over 16% annually, B.Ed graduates from NCTE-recognised institutions like{' '}
-                <strong>JKKN College of Education</strong> are in higher demand than ever in 2026.
+                <strong>JKKN College of Education</strong> are in higher demand than ever in 2027.
               </p>
             </div>
 
             {/* ── Section 1: Career Landscape ── */}
             <section id="career-landscape" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                B.Ed Career Landscape in India 2026
+                B.Ed Career Landscape in India 2027
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 The career landscape for B.Ed graduates in India has transformed significantly over
@@ -279,7 +279,7 @@ export default function BlogDetailPage() {
                 government school infrastructure and as private schools raise their hiring standards.
               </p>
               <p className="text-gray-600 leading-relaxed mb-5">
-                Here is a snapshot of career options available to B.Ed graduates in 2026:
+                Here is a snapshot of career options available to B.Ed graduates in 2027:
               </p>
               <ul className="space-y-2.5 mb-4">
                 {[
@@ -597,11 +597,11 @@ export default function BlogDetailPage() {
             {/* ── Section 8: Salary Comparison ── */}
             <section id="salary-comparison" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Salary Comparison for B.Ed Graduates in 2026
+                Salary Comparison for B.Ed Graduates in 2027
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 Salaries after B.Ed vary significantly by sector, location, experience, and
-                institution type. Here is a realistic salary overview for key career paths in 2026:
+                institution type. Here is a realistic salary overview for key career paths in 2027:
               </p>
               <div className="overflow-x-auto mb-5">
                 <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">

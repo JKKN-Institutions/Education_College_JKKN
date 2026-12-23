@@ -36,17 +36,17 @@ import { ADMISSION_DATE_SOURCES } from '@/lib/admissions-data'
 // ZERO. This page therefore lives on the route pattern that demonstrably works on this site.
 
 export const metadata = seoMetadata(
-  '1-Year B.Ed in Tamil Nadu 2026 - What Is Confirmed and What Is Not',
-  'Is there a one-year B.Ed in Tamil Nadu for 2026? JKKN College of Education runs the two-year B.Ed with 10 teaching subjects. We do not publish a one-year start date or eligibility rule until the official notification exists - here is where it will appear.',
+  '1-Year B.Ed in Tamil Nadu 2027 - What Is Confirmed and What Is Not',
+  'Is there a one-year B.Ed in Tamil Nadu for 2027? JKKN College of Education runs the two-year B.Ed with 10 teaching subjects. We do not publish a one-year start date or eligibility rule until the official notification exists - here is where it will appear.',
   '/blog/b-ed-one-year-2026',
   {
     keywords: [
-      '1 year b ed admission 2026',
+      '1 year b ed admission 2027',
       'one year b ed course in tamilnadu',
       '1 year bed course when will start',
-      'will b ed be 1 year from 2026',
+      'will b ed be 1 year from 2027',
       '1 year b ed after pg',
-      'b ed one year course 2026',
+      'b ed one year course 2027',
     ],
     absolute: true,
   },
@@ -93,7 +93,7 @@ const FAQS = [
     a: 'No. JKKN College of Education offers the two-year B.Ed, across 10 teaching subjects, NCTE-recognised and affiliated to Tamil Nadu Teachers Education University. That is the programme you can apply to today.',
   },
   {
-    q: 'Will the B.Ed become a 1-year course from 2026?',
+    q: 'Will the B.Ed become a 1-year course from 2027?',
     a: 'We are not going to tell you either way, because we cannot show you a source for it. Any change to the length of the B.Ed is announced by the national and state authorities, not by a college. Check the official portals linked on this page rather than trusting any college website, including ours.',
   },
   {
@@ -351,7 +351,7 @@ export default function OneYearBEdPage() {
                 href="/admissions"
                 className="inline-block bg-[#006837] text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-[#7cb983] transition-colors"
               >
-                B.Ed admission 2026-27
+                B.Ed admission 2027-28
               </Link>
               <Link
                 href="/contact"

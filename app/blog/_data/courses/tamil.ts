@@ -7,10 +7,10 @@ export const tamilBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Tamil Language',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Tamil Course 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Tamil 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Tamil Course 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Tamil 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Tamil specialization in Tamil Nadu 2026 — eligibility, TNTEU syllabus, career scope as Tamil teacher, salary expectations, top recruiters, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Tamil specialization in Tamil Nadu 2027 — eligibility, TNTEU syllabus, career scope as Tamil teacher, salary expectations, top recruiters, and admission at JKKN College of Education.',
   keywords: [
     'b.ed tamil', 'b.ed tamil course', 'b.ed tamil eligibility', 'b.ed tamil syllabus',
     'b.ed tamil career', 'b.ed tamil salary', 'tamil teacher training', 'tntet tamil',
@@ -145,7 +145,7 @@ export const tamilBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Tamil teacher salaries in Tamil Nadu vary significantly by employer type (government vs private), location (metro vs rural), and qualification level (B.Ed alone vs B.Ed + M.A. + TNTET). Below is the realistic 2026 salary landscape:',
+      'B.Ed Tamil teacher salaries in Tamil Nadu vary significantly by employer type (government vs private), location (metro vs rural), and qualification level (B.Ed alone vs B.Ed + M.A. + TNTET). Below is a realistic salary landscape:',
     rows: [
       { role: 'Government BT Assistant (Tamil)', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government BT Assistant (Tamil)', experience: '10+ years', salary: '₹65,000–₹85,000 (with increments + DA)' },
@@ -189,7 +189,7 @@ export const tamilBlogData: CourseBlogData = {
       a: 'Yes. Even after B.Ed Tamil, you must clear TNTET (Tamil Nadu Teacher Eligibility Test) — Paper I for Classes 1–5 or Paper II for Classes 6–8 — before applying for government Tamil teacher posts through TRB. For PG Assistant Tamil (Classes 11–12), you additionally need M.A. Tamil. JKKN integrates TNTET preparation into the B.Ed curriculum.',
     },
     {
-      q: 'What is the salary of a B.Ed Tamil teacher in 2026?',
+      q: 'What is the salary of a B.Ed Tamil teacher in 2027?',
       a: 'Government BT Tamil teachers start at ₹35,900 basic pay (₹48,000–₹55,000 total including DA, HRA). CBSE Tamil teachers in Chennai/Coimbatore earn ₹25,000–₹45,000 starting, growing to ₹70,000+ with experience and M.A. qualification. Matriculation schools pay ₹15,000–₹30,000. Online Tamil tutoring rates range ₹400–₹800/hour.',
     },
     {
@@ -210,7 +210,7 @@ export const tamilBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Tamil', 'Tamil Teacher', 'TNTET Tamil', 'TNTEU', 'Tamil Pedagogy', '2026 Admissions'],
+  tags: ['B.Ed Tamil', 'Tamil Teacher', 'TNTET Tamil', 'TNTEU', 'Tamil Pedagogy', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-english-2026', subject: 'English' },

@@ -6,10 +6,10 @@ export const commerceBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Commerce',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Commerce 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Commerce 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Commerce 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Commerce 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Commerce specialization 2026 — eligibility, TNTEU syllabus, career as Commerce teacher, CA/CMA coaching options, Ed-Tech roles, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Commerce specialization 2027 — eligibility, TNTEU syllabus, career as Commerce teacher, CA/CMA coaching options, Ed-Tech roles, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed commerce', 'b.ed commerce course', 'b.ed commerce eligibility', 'b.ed commerce syllabus',
     'commerce teacher career', 'cbse commerce teacher salary', 'ca foundation coaching',
@@ -144,7 +144,7 @@ export const commerceBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Commerce offers a strong salary range with multiple high-earning streams beyond traditional school teaching. The 2026 landscape:',
+      'B.Ed Commerce offers a strong salary range with multiple high-earning streams beyond traditional school teaching. The salary landscape:',
     rows: [
       { role: 'CBSE Commerce Teacher (Metro)', experience: 'Entry', salary: '₹35,000–₹70,000' },
       { role: 'International School Commerce', experience: 'Entry to Mid', salary: '₹50,000–₹1,20,000' },
@@ -209,7 +209,7 @@ export const commerceBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Commerce', 'Commerce Teacher', 'CBSE Accountancy Teacher', 'CA Foundation Faculty', 'Business Studies', '2026 Admissions'],
+  tags: ['B.Ed Commerce', 'Commerce Teacher', 'CBSE Accountancy Teacher', 'CA Foundation Faculty', 'Business Studies', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-economics-2026', subject: 'Economics' },

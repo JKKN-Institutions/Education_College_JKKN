@@ -6,10 +6,10 @@ export const physicsBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Physics',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Physics 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Physics 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Physics 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Physics 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Physics specialization 2026 — eligibility, TNTEU syllabus, career as Physics teacher, JEE/NEET coaching options, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Physics specialization 2027 — eligibility, TNTEU syllabus, career as Physics teacher, JEE/NEET coaching options, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed physics', 'b.ed physics course', 'b.ed physics eligibility', 'b.ed physics syllabus',
     'physics teacher career', 'cbse physics teacher salary', 'jee neet physics faculty',
@@ -144,7 +144,7 @@ export const physicsBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Physics offers a wide salary range from stable government posts to ultra-high JEE/NEET coaching earnings. The 2026 salary landscape:',
+      'B.Ed Physics offers a wide salary range from stable government posts to ultra-high JEE/NEET coaching earnings. The salary landscape:',
     rows: [
       { role: 'Government BT (Science) — Physics', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Physics)', experience: 'Entry — with M.Sc. Physics', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -209,7 +209,7 @@ export const physicsBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Physics', 'Physics Teacher', 'TNTET Physics', 'JEE Physics Faculty', 'NEET Physics', '2026 Admissions'],
+  tags: ['B.Ed Physics', 'Physics Teacher', 'TNTET Physics', 'JEE Physics Faculty', 'NEET Physics', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-chemistry-2026', subject: 'Chemistry' },

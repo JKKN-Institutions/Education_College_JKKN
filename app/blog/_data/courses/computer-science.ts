@@ -13,10 +13,10 @@ export const computerScienceBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Computer Science',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Computer Science 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Computer Science 2026: Complete Course Guide — Eligibility, Syllabus, Career & Salary',
+  title: 'B.Ed Computer Science 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Computer Science 2027: Complete Course Guide — Eligibility, Syllabus, Career & Salary',
   metaDescription:
-    'B.Ed Computer Science 2026 — eligibility, TNTEU syllabus, careers as a CS teacher, and how to find B.Ed Computer Science colleges in Tamil Nadu on the NCTE and TNTEU lists. Admission at JKKN College of Education.',
+    'B.Ed Computer Science 2027 — eligibility, TNTEU syllabus, careers as a CS teacher, and how to find B.Ed Computer Science colleges in Tamil Nadu on the NCTE and TNTEU lists. Admission at JKKN College of Education.',
   keywords: [
     'b.ed computer science', 'b.ed cs course', 'b.ed computer science eligibility', 'b.ed cs syllabus',
     'computer science teacher career', 'coding teacher',
@@ -196,7 +196,7 @@ export const computerScienceBlogData: CourseBlogData = {
       a: 'No official list shows it by subject. TNTEU lists 650 affiliated B.Ed colleges, but not their subjects, so check a college on the NCTE and TNTEU lists and ask it in writing whether Computer Science is offered this year. JKKN College of Education, Komarapalayam offers B.Ed Computer Science as one of 10 teaching subjects.',
     },
     {
-      q: 'Is B.Ed Computer Science a good career choice in 2026?',
+      q: 'Is B.Ed Computer Science a good career choice in 2027?',
       a: 'It suits graduates who want to teach computing. Government and private schools both ask for a B.Ed, and ed-tech and training roles add options outside schools. Government posts are won through TRB, KVS or NVS recruitment exams, so prepare for the exam as well as the degree.',
     },
     {
@@ -204,7 +204,7 @@ export const computerScienceBlogData: CourseBlogData = {
       a: 'Yes. Online learning platforms and coding programmes for school students hire computer science teachers for live classes, content and curriculum roles. Hiring and pay vary by company, so check each employer directly.',
     },
     {
-      q: 'How much does a B.Ed CS teacher earn in 2026?',
+      q: 'How much does a B.Ed CS teacher earn in 2027?',
       a: 'It depends on the employer. Government posts follow the pay level printed in each TRB, KVS or NVS recruitment notification. Private schools and ed-tech companies set their own pay. We do not publish salary figures because we have no verified source for them.',
     },
     {

@@ -6,10 +6,10 @@ export const mathematicsBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Mathematics',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Mathematics 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Mathematics 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Mathematics 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Mathematics 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Mathematics specialization 2026 — eligibility, TNTEU syllabus, career as Maths teacher, CBSE/ICSE recruiters, salary expectations, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Mathematics specialization 2027 — eligibility, TNTEU syllabus, career as Maths teacher, CBSE/ICSE recruiters, salary expectations, and admission at JKKN College of Education.',
   keywords: [
     'b.ed mathematics', 'b.ed maths', 'b.ed mathematics course', 'b.ed maths eligibility',
     'b.ed maths syllabus', 'mathematics teacher career', 'cbse maths teacher salary', 'tntet maths',
@@ -188,7 +188,7 @@ export const mathematicsBlogData: CourseBlogData = {
       a: 'Yes — and this is one of the highest-earning paths. FIITJEE, Aakash, Allen, Resonance, BYJU\'S Tuition Centres hire B.Ed Maths graduates as faculty. Entry-level coaching faculty earn ₹40,000–₹80,000, while senior faculty with proven JEE/NEET selection records earn ₹2,00,000–₹5,00,000 monthly. Star faculty earn ₹10–₹50 lakhs annually.',
     },
     {
-      q: 'How much does a B.Ed Maths teacher earn in 2026?',
+      q: 'How much does a B.Ed Maths teacher earn in 2027?',
       a: 'Government BT Maths starts at ₹48,000–₹55,000 total. CBSE Maths teachers in Chennai/Bangalore earn ₹35,000–₹70,000 starting. International schools pay ₹50,000–₹1,50,000. Coaching institute faculty earn ₹40,000–₹3,00,000. Online tutors (Cuemath, Vedantu) earn ₹400–₹2,500/hour. The salary ceiling is the highest among all B.Ed specializations.',
     },
     {
@@ -209,7 +209,7 @@ export const mathematicsBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Mathematics', 'Maths Teacher', 'TNTET Maths', 'JEE Maths Faculty', 'Cuemath', '2026 Admissions'],
+  tags: ['B.Ed Mathematics', 'Maths Teacher', 'TNTET Maths', 'JEE Maths Faculty', 'Cuemath', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-physics-2026', subject: 'Physics' },

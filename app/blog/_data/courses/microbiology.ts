@@ -6,10 +6,10 @@ export const microbiologyBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Microbiology',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Microbiology 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Microbiology 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Microbiology 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Microbiology 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Microbiology specialization 2026 — eligibility, TNTEU syllabus, career as Biology/Microbiology teacher, NEET coaching, biotech outreach, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Microbiology specialization 2027 — eligibility, TNTEU syllabus, career as Biology/Microbiology teacher, NEET coaching, biotech outreach, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed microbiology', 'b.ed microbiology course', 'b.ed microbiology eligibility',
     'microbiology teacher career', 'biotechnology teacher', 'neet biology faculty',
@@ -143,7 +143,7 @@ export const microbiologyBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Microbiology offers solid biology teacher earnings with unique upside in biotechnology-focused roles. The 2026 landscape:',
+      'B.Ed Microbiology offers solid biology teacher earnings with unique upside in biotechnology-focused roles. The salary landscape:',
     rows: [
       { role: 'Government BT (Science) — Biology', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Biology/Microbiology)', experience: 'Entry — with M.Sc.', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -208,7 +208,7 @@ export const microbiologyBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Microbiology', 'Biology Teacher', 'Biotechnology Teacher', 'NEET Biology Faculty', 'Post-COVID Education', '2026 Admissions'],
+  tags: ['B.Ed Microbiology', 'Biology Teacher', 'Biotechnology Teacher', 'NEET Biology Faculty', 'Post-COVID Education', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-botany-2026', subject: 'Botany' },

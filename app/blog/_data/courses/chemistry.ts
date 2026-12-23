@@ -6,10 +6,10 @@ export const chemistryBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Chemistry',
   category: 'B.Ed Specializations',
 
-  title: 'B.Ed Chemistry 2026: Eligibility, Syllabus, Career & Salary Guide',
-  h1: 'B.Ed Chemistry 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: 'B.Ed Chemistry 2027: Eligibility, Syllabus, Career & Salary Guide',
+  h1: 'B.Ed Chemistry 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
-    'Complete guide to B.Ed Chemistry specialization 2026 — eligibility, TNTEU syllabus, career as Chemistry teacher, NEET/JEE coaching opportunities, salary, and admission at JKKN College of Education.',
+    'Complete guide to B.Ed Chemistry specialization 2027 — eligibility, TNTEU syllabus, career as Chemistry teacher, NEET/JEE coaching opportunities, salary, and admission at JKKN College of Education.',
   keywords: [
     'b.ed chemistry', 'b.ed chemistry course', 'b.ed chemistry eligibility', 'b.ed chemistry syllabus',
     'chemistry teacher career', 'cbse chemistry teacher salary', 'neet chemistry faculty',
@@ -144,7 +144,7 @@ export const chemistryBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Chemistry offers a wide salary range — from stable government posts to ultra-high NEET coaching earnings. The 2026 landscape:',
+      'B.Ed Chemistry offers a wide salary range — from stable government posts to ultra-high NEET coaching earnings. The salary landscape:',
     rows: [
       { role: 'Government BT (Science) — Chemistry', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Chemistry)', experience: 'Entry — with M.Sc.', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -209,7 +209,7 @@ export const chemistryBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Chemistry', 'Chemistry Teacher', 'TNTET Chemistry', 'NEET Chemistry Faculty', 'JEE Chemistry', '2026 Admissions'],
+  tags: ['B.Ed Chemistry', 'Chemistry Teacher', 'TNTET Chemistry', 'NEET Chemistry Faculty', 'JEE Chemistry', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-physics-2026', subject: 'Physics' },

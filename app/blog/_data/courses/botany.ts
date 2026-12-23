@@ -6,8 +6,8 @@ export const botanyBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Botany',
   category: 'B.Ed Specializations',
 
-  title: "B.Ed Botany 2026: Syllabus, Career & Salary Guide",
-  h1: 'B.Ed Botany 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: "B.Ed Botany 2027: Syllabus, Career & Salary Guide",
+  h1: 'B.Ed Botany 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
     "B.Ed Botany explained — eligibility, the TNTEU syllabus, and the school-teaching and coaching routes a Biology specialisation opens.",
   keywords: [
@@ -143,7 +143,7 @@ export const botanyBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Botany offers a healthy salary range — from stable government posts to premium NEET coaching earnings. The 2026 landscape:',
+      'B.Ed Botany offers a healthy salary range — from stable government posts to premium NEET coaching earnings. The salary landscape:',
     rows: [
       { role: 'Government BT (Science) — Biology', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Botany)', experience: 'Entry — with M.Sc.', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -208,7 +208,7 @@ export const botanyBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Botany', 'Biology Teacher', 'TNTET Biology', 'NEET Biology Faculty', 'Plant Science', '2026 Admissions'],
+  tags: ['B.Ed Botany', 'Biology Teacher', 'TNTET Biology', 'NEET Biology Faculty', 'Plant Science', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-zoology-2026', subject: 'Zoology' },

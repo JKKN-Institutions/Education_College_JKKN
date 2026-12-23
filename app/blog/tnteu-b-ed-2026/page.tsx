@@ -34,17 +34,17 @@ import { seoMetadata } from '@/lib/seo-metadata'
 // states our affiliation as our own statement and links TNTEU's list for the reader to check.
 
 export const metadata = seoMetadata(
-  'TNTEU B.Ed 2026 - What the University Decides and Where It Publishes It',
+  'TNTEU B.Ed 2027 - What the University Decides and Where It Publishes It',
   'Tamil Nadu Teachers Education University (TNTEU) awards the B.Ed degree and sets the academic calendar, syllabus and examinations. Here is what TNTEU decides, what a college decides, and the exact TNTEU page for each question.',
   '/blog/tnteu-b-ed-2026',
   {
     keywords: [
-      'tnteu b ed admission 2026',
-      'tnteu admission 2026',
+      'tnteu b ed admission 2027',
+      'tnteu admission 2027',
       'tamil nadu teachers education university b ed admission',
-      'tnteu application form 2026',
+      'tnteu application form 2027',
       'tnteu eligibility criteria',
-      'tnteu counselling 2026',
+      'tnteu counselling 2027',
     ],
     absolute: true,
   },
@@ -125,8 +125,8 @@ const FAQS = [
     a: 'From TNTEU. JKKN College of Education is an affiliated college, so you study here and the university awards the degree. That is why the syllabus and the examination schedule are the same at every affiliated college in the state.',
   },
   {
-    q: 'When is the TNTEU B.Ed admission last date for 2026?',
-    a: 'We are not printing a date. Under the 2026-27 Tamil Nadu guidelines (G.O.(D) No.144, para VII.1), Government and Government-Aided college dates come from the state, and a self-financing college announces its own dates on its website. We publish ours only once they are fixed, because an approximate date is how an applicant misses a real one. The TNTEU notifications page linked above is where it appears.',
+    q: 'When is the TNTEU B.Ed admission last date for 2027-28?',
+    a: 'No 2027-28 date is out yet (as of 23 December 2026). For 2026-27, the TNTEU last date for its self-financing colleges was 22 October 2026. Under the 2026-27 Tamil Nadu guidelines (G.O.(D) No.144, para VII.1), Government and Government-Aided college dates come from the state, and a self-financing college announces its own dates on its website. We publish ours only once they are fixed, because an approximate date is how an applicant misses a real one. The TNTEU notifications page linked above is where it appears.',
   },
   {
     q: 'Where do I find the TNTEU exam time table or result?',
@@ -156,7 +156,7 @@ export default function TnteuBEdPage() {
         items={[
           { name: 'Home', href: '/' },
           { name: 'Blog', href: '/blog' },
-          { name: 'TNTEU B.Ed 2026', href: '/blog/tnteu-b-ed-2026' },
+          { name: 'TNTEU B.Ed 2027', href: '/blog/tnteu-b-ed-2026' },
         ]}
       />
       <JsonLd data={faqSchema} />

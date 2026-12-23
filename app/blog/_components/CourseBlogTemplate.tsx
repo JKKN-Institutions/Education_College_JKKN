@@ -45,13 +45,13 @@ const tocItems = [
 const popularPosts = [
   {
     category: 'B.Ed Admissions',
-    title: 'B.Ed Admission 2026 in Tamil Nadu: Eligibility, Process & Key Dates',
+    title: 'B.Ed Admission 2027-28 in Tamil Nadu: Eligibility, Process & Key Dates',
     date: 'Feb 20, 2026',
     href: '/blog/top-10-career-options-after-bed-2026',
   },
   {
     category: 'Teaching Careers',
-    title: 'Top 10 Career Options After B.Ed in India [2026 Updated]',
+    title: 'Top 10 Career Options After B.Ed in India 2027',
     date: 'Feb 18, 2026',
     href: '/blog/top-10-career-options-after-bed-2026',
   },
@@ -256,7 +256,7 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
         <div className="w-full rounded-2xl bg-gradient-to-br from-[#7cb983] via-[#6ba872] to-[#006837] flex flex-col items-center justify-center py-16 sm:py-20 gap-3">
           <GraduationCap className="w-12 h-12 text-white" strokeWidth={1.5} />
           <p className="text-white font-semibold text-lg text-center px-4">
-            B.Ed {data.subject} — Complete Course Guide 2026
+            B.Ed {data.subject} — Complete Course Guide 2027
           </p>
           <p className="text-white/70 text-sm">JKKN College of Education</p>
         </div>

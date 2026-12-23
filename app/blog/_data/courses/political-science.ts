@@ -6,8 +6,8 @@ export const politicalScienceBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Political Science',
   category: 'B.Ed Specializations',
 
-  title: "B.Ed Political Science 2026: Syllabus, Career & Salary",
-  h1: 'B.Ed Political Science 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: "B.Ed Political Science 2027: Syllabus, Career & Salary",
+  h1: 'B.Ed Political Science 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
     "B.Ed Political Science explained — who can apply, what the TNTEU syllabus covers, and the teaching and civil-service routes it opens.",
   keywords: [
@@ -143,7 +143,7 @@ export const politicalScienceBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Political Science offers a strong salary range with UPSC coaching providing the highest earning ceiling. The 2026 landscape:',
+      'B.Ed Political Science offers a strong salary range with UPSC coaching providing the highest earning ceiling. The salary landscape:',
     rows: [
       { role: 'Government BT (Social Science) — Civics', experience: 'Entry — Fresh recruit', salary: '₹35,900 basic + DA/HRA = ₹48,000–₹55,000' },
       { role: 'Government PG Assistant (Political Science)', experience: 'Entry — with M.A. Pol Sci', salary: '₹56,100 basic + DA/HRA = ₹70,000–₹80,000' },
@@ -208,7 +208,7 @@ export const politicalScienceBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Political Science', 'Political Science Teacher', 'CBSE Political Science', 'UPSC Polity Faculty', 'Civil Services Coaching', '2026 Admissions'],
+  tags: ['B.Ed Political Science', 'Political Science Teacher', 'CBSE Political Science', 'UPSC Polity Faculty', 'Civil Services Coaching', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-social-science-2026', subject: 'Social Science' },

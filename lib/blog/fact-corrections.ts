@@ -136,7 +136,13 @@ const RULES: Readonly<Record<string, readonly Rule[]>> = {
   ],
 };
 
+// Admission year moved to 2027-28 on 2026-12-23 (user's choice). Exact phrases, for every post.
+const YEAR_RULES: readonly Rule[] = [
+  ["complete B.Ed guide for 2026", "complete B.Ed guide for 2027"],
+  ["the syllabus for a 2026 intake", "the syllabus for a 2027 intake"],
+];
+
 export function withFactCorrections(slug: string, html: string): string {
   // split/join, not replace(): a "$" in the new text must stay a plain character.
-  return (RULES[slug] ?? []).reduce((text, [old, next]) => text.split(old).join(next), html);
+  return [...(RULES[slug] ?? []), ...YEAR_RULES].reduce((text, [old, next]) => text.split(old).join(next), html);
 }

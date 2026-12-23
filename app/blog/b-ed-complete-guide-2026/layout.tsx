@@ -3,9 +3,9 @@ import { JsonLd } from '@/components/JsonLd';
 import { BreadcrumbJsonLd } from '@/components/BreadcrumbJsonLd';
 
 const SLUG = 'b-ed-complete-guide-2026';
-const TITLE = 'B.Ed Complete Guide 2026 — Eligibility, Curriculum, Fees & Careers';
+const TITLE = 'B.Ed Complete Guide 2027 — Eligibility, Curriculum, Fees & Careers';
 const DESCRIPTION =
-  'Comprehensive B.Ed 2026 guide from JKKN College of Education — eligibility, curriculum, admission routes, fee structure, career scope, and admission process.';
+  'Comprehensive B.Ed 2027 guide from JKKN College of Education — eligibility, curriculum, admission routes, fee structure, career scope, and admission process.';
 const URL = `https://edu.jkkn.ac.in/blog/${SLUG}`;
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           '@type': 'BlogPosting',
           headline: TITLE,
           datePublished: '2026-02-20',
-          dateModified: '2026-04-15',
+          dateModified: '2026-12-23',
           image: 'https://edu.jkkn.ac.in/images/og-default.png',
           description: DESCRIPTION,
           author: {
@@ -50,7 +50,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         items={[
           { name: 'Home', href: '/' },
           { name: 'Blog', href: '/blog' },
-          { name: 'B.Ed Complete Guide 2026', href: `/blog/${SLUG}` },
+          { name: 'B.Ed Complete Guide 2027', href: `/blog/${SLUG}` },
         ]}
       />
       {children}

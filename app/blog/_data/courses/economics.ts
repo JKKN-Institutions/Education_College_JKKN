@@ -6,8 +6,8 @@ export const economicsBlogData: CourseBlogData = {
   courseFullName: 'Bachelor of Education in Economics',
   category: 'B.Ed Specializations',
 
-  title: "B.Ed Economics 2026: Syllabus, Career & Salary Guide",
-  h1: 'B.Ed Economics 2026: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
+  title: "B.Ed Economics 2027: Syllabus, Career & Salary Guide",
+  h1: 'B.Ed Economics 2027: Complete Course Guide — Eligibility, Syllabus, Career Scope & Salary',
   metaDescription:
     "B.Ed Economics explained — eligibility, the TNTEU syllabus, and the teaching and competitive-exam routes it opens.",
   keywords: [
@@ -143,7 +143,7 @@ export const economicsBlogData: CourseBlogData = {
 
   salary: {
     intro:
-      'B.Ed Economics offers a strong salary range with the UPSC coaching industry providing the highest earning ceiling. The 2026 landscape:',
+      'B.Ed Economics offers a strong salary range with the UPSC coaching industry providing the highest earning ceiling. The salary landscape:',
     rows: [
       { role: 'CBSE Economics Teacher (Metro)', experience: 'Entry', salary: '₹35,000–₹70,000' },
       { role: 'International School Economics', experience: 'Entry to Mid', salary: '₹50,000–₹1,20,000' },
@@ -208,7 +208,7 @@ export const economicsBlogData: CourseBlogData = {
     },
   ],
 
-  tags: ['B.Ed Economics', 'Economics Teacher', 'CBSE Economics Teacher', 'UPSC Economics Faculty', 'Civil Services Coaching', '2026 Admissions'],
+  tags: ['B.Ed Economics', 'Economics Teacher', 'CBSE Economics Teacher', 'UPSC Economics Faculty', 'Civil Services Coaching', '2027 Admissions'],
 
   relatedCourses: [
     { slug: 'b-ed-commerce-2026', subject: 'Commerce' },
