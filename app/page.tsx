@@ -11,6 +11,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { HomePopup } from '@/components/HomePopup';
 import EnquiryButton from '@/components/lead/EnquiryButton';
 import EducationEnquiryForm from "@/components/lead/EducationEnquiryForm";
+import HomeCoursePicker from "@/components/HomeCoursePicker";
 
 export const metadata: Metadata = {
   title: 'JKKN College of Education | NCTE Approved B.Ed College Namakkal',
@@ -374,6 +375,11 @@ export default async function Home() {
                 <span className="text-[#7cb983]">Transform Your Teaching Career</span>
               </h1>
 
+              {/* Course cards right under the heading (2026-12-26, lib/home-courses.ts) */}
+              <div className="mb-6">
+                <HomeCoursePicker />
+              </div>
+
               {/* Phones: the call button right under the heading, inside the first screen (2026-10-16).
                   Renamed "Get a Call Back" -> "Call Counsellor" 2026-11-04: it is now a call gate,
                   form then dialer in the same tap (lib/call-gate.ts), as on the Dental site. */}
@@ -440,7 +446,7 @@ export default async function Home() {
             {/* lg and up: the 3-box enquiry card takes the photo's place (2026-10-16) */}
             {/* White card, mockup #7 (user's pick 2026-10-22): the form's own 3-step strip replaces the
                 old sub-line, so the heading sits straight above it. */}
-            <div className="hidden lg:block rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6 lg:p-7 text-left">
+            <div className="hidden lg:block lg:self-start rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6 lg:p-7 text-left">
               <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Get B.Ed fee and admission details</h2>
               <EducationEnquiryForm sourcePage="home-hero" compact bare />
             </div>
