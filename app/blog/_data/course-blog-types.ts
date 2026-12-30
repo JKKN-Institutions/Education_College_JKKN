@@ -45,6 +45,9 @@ export interface CourseBlogData {
   subject: string;
   subjectTamil?: string;
   courseFullName: string;
+  /** True when JKKN does not run this teaching subject. The page then says so, lists the 10 subjects JKKN has, and
+   *  drops the "apply at JKKN" lines and the Course schema that names JKKN as the provider. */
+  notOffered?: true;
 
   // SEO
   title: string;

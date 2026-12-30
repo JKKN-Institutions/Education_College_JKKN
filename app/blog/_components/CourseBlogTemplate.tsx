@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import type { CourseBlogData } from '@/app/blog/_data/course-blog-types';
 import EducationEnquiryForm from '@/components/lead/EducationEnquiryForm';
-import { DEFAULT_PROGRAMME_BY_DEPARTMENT } from '@/lib/education-programmes';
+import { DEFAULT_PROGRAMME_BY_DEPARTMENT, EDUCATION_PROGRAMMES } from '@/lib/education-programmes';
 
 // Step 3 of the 10,300-lead plan (2026-11-02). Blog slug -> department key, so the form opens on
 // that subject's programme ONLY where lib/education-programmes.ts has a measured mapping
@@ -150,6 +150,43 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
 
   const pageUrl = `https://edu.jkkn.ac.in/blog/${data.slug}`;
 
+  const enquiry = (
+    <>
+      {/* Step 3 (2026-11-02): compact enquiry form right after the first section. GA4
+          2026-08-03..11-01: these course blogs had 982 page views and no inline form; on a
+          375 px phone the first Apply link sat 12.9-13.8 screens down (live measure). */}
+      {data.notOffered && (
+        <div className="mb-6">
+          <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-[15px] leading-relaxed text-gray-800">
+            <strong>Please note:</strong> {data.subject} is not one of the {EDUCATION_PROGRAMMES.length} B.Ed teaching subjects at JKKN College of Education.
+          </p>
+          <h2 className="mt-6 text-xl sm:text-2xl font-bold text-gray-900">B.Ed subjects you can study at JKKN</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {EDUCATION_PROGRAMMES.map((p) => (
+              <li key={p.id} className="rounded-full border border-[#7cb983] bg-white px-3.5 py-1.5 text-sm font-semibold text-[#006837]">
+                {p.label.replace('B.Ed — ', '')}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm text-gray-600">100 seats a year. ₹35,000 a year (management quota).</p>
+        </div>
+      )}
+      <div id="enquire" className="mb-12 scroll-mt-20 rounded-2xl border border-[#7cb983]/40 bg-[#FBFBEE] p-4 sm:p-6">
+        <h2 className="text-lg sm:text-xl font-bold text-[#006837] mb-1">
+          {data.notOffered ? 'Which B.Ed subject fits my degree? Ask our team' : 'Questions about B.Ed admission at JKKN?'}
+        </h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Leave your name and mobile number, then call or WhatsApp the JKKN admission office right away.
+        </p>
+        <EducationEnquiryForm
+          sourcePage={`blog-${data.slug}`}
+          defaultProgrammeId={blogProgrammeId(data.slug)}
+          compact
+        />
+      </div>
+    </>
+  );
+
   return (
     <div className="min-h-screen bg-white">
       <JsonLd
@@ -201,22 +238,24 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
           ],
         }}
       />
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'Course',
-          name: data.courseFullName,
-          description: data.metaDescription,
-          provider: {
-            '@type': 'CollegeOrUniversity',
-            name: 'JKKN College of Education',
-            sameAs: 'https://edu.jkkn.ac.in',
-          },
-          educationalCredentialAwarded: 'Bachelor of Education (B.Ed)',
-          timeRequired: 'P2Y',
-          occupationalCategory: 'School Teacher',
-        }}
-      />
+      {!data.notOffered && (
+        <JsonLd
+          data={{
+            '@context': 'https://schema.org',
+            '@type': 'Course',
+            name: data.courseFullName,
+            description: data.metaDescription,
+            provider: {
+              '@type': 'CollegeOrUniversity',
+              name: 'JKKN College of Education',
+              sameAs: 'https://edu.jkkn.ac.in',
+            },
+            educationalCredentialAwarded: 'Bachelor of Education (B.Ed)',
+            timeRequired: 'P2Y',
+            occupationalCategory: 'School Teacher',
+          }}
+        />
+      )}
 
       <Header />
 
@@ -280,6 +319,9 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
               <p className="text-gray-700 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: data.quickAnswer }} />
             </div>
 
+            {/* A subject JKKN does not have: the note, the 10 subjects and the form come before the long read. */}
+            {data.notOffered && enquiry}
+
             {/* Section 1: What is */}
             <section id="what-is" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
@@ -299,22 +341,7 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
               </ul>
             </section>
 
-            {/* Step 3 (2026-11-02): compact enquiry form right after the first section. GA4
-                2026-08-03..11-01: these course blogs had 982 page views and no inline form; on a
-                375 px phone the first Apply link sat 12.9-13.8 screens down (live measure). */}
-            <div id="enquire" className="mb-12 scroll-mt-20 rounded-2xl border border-[#7cb983]/40 bg-[#FBFBEE] p-4 sm:p-6">
-              <h2 className="text-lg sm:text-xl font-bold text-[#006837] mb-1">
-                Questions about B.Ed admission at JKKN?
-              </h2>
-              <p className="text-sm text-gray-600 mb-4">
-                Leave your name and mobile number, then call or WhatsApp the JKKN admission office right away.
-              </p>
-              <EducationEnquiryForm
-                sourcePage={`blog-${data.slug}`}
-                defaultProgrammeId={blogProgrammeId(data.slug)}
-                compact
-              />
-            </div>
+            {!data.notOffered && enquiry}
 
             {/* Section 2: Why Choose */}
             <section id="why-choose" className="mb-12 scroll-mt-20">
@@ -450,10 +477,10 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
                 <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
                 <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
                 <h3 className="text-xl font-bold text-white mb-2 relative z-10">
-                  Ready to Become a {data.subject} Teacher?
+                  {data.notOffered ? 'Ready to Become a Teacher?' : `Ready to Become a ${data.subject} Teacher?`}
                 </h3>
                 <p className="text-white/80 text-sm mb-6 relative z-10">
-                  Apply for B.Ed {data.subject} at JKKN College of Education — NCTE recognised, TNTEU affiliated, 10 teaching subjects within 100 seats a year, ₹35,000 a year (Management Quota).
+                  Apply for B.Ed {data.notOffered ? '' : `${data.subject} `}at JKKN College of Education — NCTE recognised, TNTEU affiliated, 10 teaching subjects within 100 seats a year, ₹35,000 a year (Management Quota).
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center relative z-10">
                   <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=edu.jkkn.ac.in&utm_campaign=blog-components-courseblogtemplate" target="_blank" rel="noopener noreferrer" className="bg-white text-[#006837] font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-gray-100 transition-colors">
@@ -525,7 +552,7 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
             {/* Section 8: Why JKKN */}
             <section id="why-jkkn" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Why Choose JKKN College of Education for B.Ed {data.subject}?
+                {data.notOffered ? 'B.Ed at JKKN College of Education' : `Why Choose JKKN College of Education for B.Ed ${data.subject}?`}
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: data.whyJkkn.intro }} />
               <div className="space-y-6">
@@ -640,7 +667,7 @@ export default function CourseBlogTemplate({ data }: { data: CourseBlogData }) {
                   <span className="w-2 h-2 rounded-full bg-green-500" />
                   <span className="text-green-600 text-xs font-bold uppercase tracking-wide">Enquiry open</span>
                 </div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">B.Ed {data.subject} Admission 2027-28</h4>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">B.Ed {data.notOffered ? '' : `${data.subject} `}Admission 2027-28</h4>
                 <p className="text-gray-500 text-xs mb-4">NCTE recognised, TNTEU affiliated - JKKN College of Education, Komarapalayam</p>
                 <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=edu.jkkn.ac.in&utm_campaign=blog-components-courseblogtemplate" target="_blank" rel="noopener noreferrer" className="block w-full bg-[#006837] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#004d28] transition-colors text-center">
                   Apply Now →

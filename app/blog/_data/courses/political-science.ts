@@ -4,6 +4,8 @@ export const politicalScienceBlogData: CourseBlogData = {
   slug: 'b-ed-political-science-2026',
   subject: 'Political Science',
   courseFullName: 'Bachelor of Education in Political Science',
+  // Not among the 10 teaching subjects on the CRM form and the TNTEU faculty return (checked 2026-12-30).
+  notOffered: true,
   category: 'B.Ed Specializations',
 
   title: "B.Ed Political Science 2027: Syllabus, Career & Salary",
@@ -23,13 +25,13 @@ export const politicalScienceBlogData: CourseBlogData = {
   wordCount: '1,950 words',
 
   quickAnswer:
-    'B.Ed Political Science is a 2-year teacher training program for graduates aiming to teach Political Science / Civics at secondary and senior secondary school levels. Eligibility: B.A. and M.A. Political Science, with at least 50% in the P.G. degree. Political Science is one of the top-3 UPSC optional subjects and Indian Polity is a major UPSC Prelims/Mains topic — making B.Ed Political Science highly lucrative for UPSC Civil Services coaching career. <strong>JKKN College of Education, Komarapalayam</strong> offers B.Ed Political Science seats with NCTE approval and TNTEU affiliation.',
+    'B.Ed Political Science is a 2-year teacher training program for graduates aiming to teach Political Science / Civics at secondary and senior secondary school levels. Eligibility: B.A. and M.A. Political Science, with at least 50% in the P.G. degree. Political Science is one of the top-3 UPSC optional subjects and Indian Polity is a major UPSC Prelims/Mains topic — making B.Ed Political Science highly lucrative for UPSC Civil Services coaching career.',
 
   whatIs: {
     paragraphs: [
       'B.Ed Political Science is a specialized teacher training program preparing graduates to teach Political Science / Civics — Indian Constitution, political theory, comparative government, international relations, public administration — at secondary (Classes 6–10) and senior secondary (Classes 11–12) school levels. B.Ed Political Science graduates also teach Social Science (with Civics dominance) in Classes 6–10.',
       'B.Ed Political Science is a strategic specialization because Political Science is among the top-3 most popular UPSC Civil Services optional subjects (chosen by 12–15% of UPSC aspirants annually). Indian Polity also dominates UPSC Prelims and Mains General Studies — making B.Ed Political Science graduates ideal candidates for UPSC coaching faculty roles earning premium rates.',
-      'The program is regulated by <strong>NCTE</strong> and at JKKN affiliated to <strong>TNTEU</strong>. The Political Science pedagogy curriculum covers teaching Indian Constitution, civic literacy, current political affairs integration, NCERT/State Board civics textbook analysis, debate and parliamentary procedure simulation, and modern UPSC-aligned polity teaching methods.',
+      'The program is regulated by <strong>NCTE</strong>, and B.Ed colleges in Tamil Nadu are affiliated to <strong>TNTEU</strong>. The Political Science pedagogy curriculum covers teaching Indian Constitution, civic literacy, current political affairs integration, NCERT/State Board civics textbook analysis, debate and parliamentary procedure simulation, and modern UPSC-aligned polity teaching methods.',
     ],
     highlights: [
       { label: 'Duration:', value: '2 years (4 semesters)' },
@@ -72,7 +74,7 @@ export const politicalScienceBlogData: CourseBlogData = {
 
   eligibility: {
     intro:
-      'To enrol in B.Ed Political Science at JKKN (or any TNTEU-affiliated college), candidates must meet the following criteria:',
+      'To enrol in B.Ed Political Science at a TNTEU-affiliated college, candidates must meet the following criteria:',
     criteria: [
       { criteria: 'Education', requirement: 'A P.G. degree in Political Science (M.A. Political Science), with Political Science also as the U.G. major (B.A. Political Science); a U.G. degree alone is not enough' },
       { criteria: 'Minimum Marks', requirement: 'At least 50% in the P.G. degree; a pass is enough for differently abled candidates (Government of Tamil Nadu, G.O.(D) No.144, 2026-27)' },
@@ -96,7 +98,7 @@ export const politicalScienceBlogData: CourseBlogData = {
       { year: 'Internship', semester: 'School-based', subjects: 'Supervised civics/political science classroom teaching, constitutional education, debate facilitation, current affairs integration, NCERT polity lesson planning, UPSC-aligned topic teaching' },
     ],
     practicalNote:
-      'At <strong>JKKN College of Education</strong>, B.Ed Political Science students complete internships at CBSE, matriculation, and government schools across Komarapalayam, Salem, Namakkal, and Erode — gaining experience teaching civics and political science under faculty with M.A./M.Phil/Ph.D Political Science backgrounds.',
+      'Before you join any college for this subject, ask for the name of its Political Science pedagogy teacher and see the TNTEU approval that lists the subject.',
   },
 
   careerScope: {
@@ -162,21 +164,19 @@ export const politicalScienceBlogData: CourseBlogData = {
 
   whyJkkn: {
     intro:
-      'JKKN College of Education delivers B.Ed Political Science with comprehensive curriculum, faculty with both teaching and UPSC coaching backgrounds, and integrated current affairs and constitutional studies approach.',
+      'JKKN College of Education, Komarapalayam does not have Political Science as a B.Ed teaching subject. It has 10 other teaching subjects.',
     points: [
-      { title: 'NCTE Recognised & TNTEU Affiliated', desc: 'Your B.Ed Political Science degree is recognized for all government recruitment (TRB, KVS, NVS), CBSE/ICSE schools, and UPSC/competitive exam coaching institutes across India.' },
-      { title: 'Faculty with Political Science + UPSC Coaching Expertise', desc: 'M.A./M.Phil/Ph.D Political Science faculty including former UPSC coaching faculty and CBSE PG Political Science teachers. Guest sessions by retired IAS officers and constitutional law professionals.' },
-      { title: 'Constitutional Studies & Current Affairs Integration', desc: 'B.Ed Political Science curriculum at JKKN explicitly integrates Indian Constitution deep-dive and daily current affairs analysis — preparing teachers ready to teach civics meaningfully and shine in UPSC coaching career applications.' },
-      { title: 'School Internship in CBSE & Government Schools', desc: 'Practice teaching at partner CBSE, matriculation, and government schools across Komarapalayam, Salem, Namakkal, and Erode — exposure to civics and political science teaching at multiple class levels.' },
-      { title: 'TNTET + UPSC Coaching Awareness', desc: 'TNTET Social Science coaching plus exposure to UPSC Political Science optional and Polity GS teaching methodology — opening high-earning coaching career streams.' },
-      { title: 'Strong Placement Network', desc: 'Active placement relationships with 60+ CBSE/matriculation schools across Kongu region and Chennai, plus UPSC/banking coaching institutes.' },
+      { title: 'The 10 teaching subjects', desc: 'Tamil, English, Mathematics, Physical Science, Biological Science, Social Science, History, Economics, Commerce and Accountancy, Computer Science.' },
+      { title: 'Seats and fee', desc: '100 seats a year across all subjects. ₹35,000 a year (management quota).' },
+      { title: 'Recognition', desc: 'NCTE recognised and affiliated to Tamil Nadu Teachers Education University (TNTEU).' },
+      { title: 'Check your degree first', desc: 'Your U.G. or P.G. major decides which subject you can take. Send your degree name to the admission office before you apply.' },
     ],
   },
 
   faqs: [
     {
-      q: 'What is the eligibility for B.Ed Political Science at JKKN?',
-      a: 'You need a P.G. degree in Political Science (M.A. Political Science) with at least 50% marks, with Political Science also as the U.G. major (B.A. Political Science). A U.G. degree alone, or a degree in Public Administration or Sociology, does not qualify; a pass is enough for differently abled candidates — confirm via +91 9345855001.',
+      q: 'What is the eligibility for B.Ed Political Science in Tamil Nadu?',
+      a: 'You need a P.G. degree in Political Science (M.A. Political Science) with at least 50% marks, with Political Science also as the U.G. major (B.A. Political Science). A U.G. degree alone, or a degree in Public Administration or Sociology, does not qualify; a pass is enough for differently abled candidates (G.O.(D) No.144, 2026-27).',
     },
     {
       q: 'Will I teach Political Science separately or as part of Social Science?',
@@ -203,8 +203,8 @@ export const politicalScienceBlogData: CourseBlogData = {
       a: 'B.Ed Political Science is more specialized — better for UPSC Political Science optional coaching (highest-earning niche) and PG Political Science teacher (Classes 11–12). B.Ed Social Science is broader — better for BT government recruitment (highest selection rates) and integrated Classes 6–10 social science teaching. For UPSC coaching career focus, B.Ed Political Science. For pure government school career, B.Ed Social Science.',
     },
     {
-      q: 'Is JKKN good for UPSC coaching career placement?',
-      a: 'JKKN exposes B.Ed Political Science students to UPSC Polity teaching methodology and current affairs integration. While JKKN does not directly place graduates in major UPSC coaching chains (mostly Delhi-based), the foundation training enables JKKN alumni to successfully apply to Vajiram, Vision IAS, Drishti IAS, and other UPSC coaching institutes for Political Science faculty positions.',
+      q: 'Does JKKN College of Education offer B.Ed Political Science?',
+      a: 'No. Political Science is not one of the 10 B.Ed teaching subjects at JKKN College of Education. The subjects are Tamil, English, Mathematics, Physical Science, Biological Science, Social Science, History, Economics, Commerce and Accountancy, and Computer Science. Call +91 9345855001 to check which one your degree fits.',
     },
   ],
 
